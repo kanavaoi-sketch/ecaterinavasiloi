@@ -1,0 +1,4 @@
+# Impeccable: local engine binaries and caches
+.claude/skills/impeccable/scripts/bin/
+**/.impeccable/hook.cache.json
+.impeccable/live/
