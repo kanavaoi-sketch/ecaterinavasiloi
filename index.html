@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ecaterina Vasiloi</title>
+<meta name="claude:search" content="A bilingual French and English personal portfolio site presenting a CV: experience, education, university projects, languages and skills. Dark wine-red night sky with twinkling, animated stars, a portrait, a timeline and project cards. A personal website, online resume or CV page with a language switch.">
+<meta name="description" content="Ecaterina Vasiloi : projets internationaux, coopération transfrontalière, diplomatie et rédaction multilingue. International projects, cross-border cooperation, diplomacy and multilingual writing.">
+<meta property="og:title" content="Ecaterina Vasiloi">
+<meta property="og:image" content="assets/ecaterina.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237a1530'/%3E%3Cpath d='M16 5l2.6 8.4L27 16l-8.4 2.6L16 27l-2.6-8.4L5 16l8.4-2.6z' fill='%23f3d9b1'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Ecaterina Vasiloi">EV <span class="spark">✦</span></a>
+  <nav class="links" aria-label="Navigation">
+    <a href="#about"><span data-l="fr">À propos</span><span data-l="en">About</span></a>
+    <a href="#experience"><span data-l="fr">Expérience</span><span data-l="en">Experience</span></a>
+    <a href="#projects"><span data-l="fr">Projets</span><span data-l="en">Projects</span></a>
+    <a href="#work"><span data-l="fr">Réalisations</span><span data-l="en">Work</span></a>
+    <a href="#education"><span data-l="fr">Formation</span><span data-l="en">Education</span></a>
+    <a href="#skills"><span data-l="fr">Compétences</span><span data-l="en">Skills</span></a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Langue / Language">
+    <button type="button" id="btn-fr" data-set="fr">FR</button>
+    <button type="button" id="btn-en" data-set="en">EN</button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-text">
+    <p class="kicker">
+      <span data-l="fr">Bonjour, je suis</span><span data-l="en">Hello, I'm</span>
+    </p>
+    <h1>Ecaterina<br><em>Vasiloi</em></h1>
+    <p class="role">
+      <span data-l="fr">Étudiante en Master Montage de Projets Transfrontaliers et Internationaux</span>
+      <span data-l="en">Master's student in Cross-Border and International Project Management</span>
+    </p>
+    <p class="pill"><span class="dot"></span>
+      <span data-l="fr">En recherche d'un stage de six mois, début entre janvier et le 1er mars 2027</span>
+      <span data-l="en">Looking for a six-month internship starting between January and 1 March 2027</span>
+    </p>
+    <div class="cta">
+      <a class="btn primary" href="#contact"><span data-l="fr">Me contacter</span><span data-l="en">Get in touch</span></a>
+      <a class="btn ghost" href="https://muckrack.com/ecaterina-vasiloi-" target="_blank" rel="noopener">
+        <span data-l="fr">Portfolio journalistique</span><span data-l="en">Writing portfolio</span> ↗</a>
+    </div>
+    <p class="place">✦ Bordeaux, France</p>
+  </div>
+  <figure class="portrait">
+    <div class="orbit" aria-hidden="true"><span>✦</span></div>
+    <div class="orbit two" aria-hidden="true"><span>✧</span></div>
+    <img src="assets/ecaterina.jpg" alt="Portrait d'Ecaterina Vasiloi" width="600" height="724">
+  </figure>
+  <a class="scroll-hint" href="#about" aria-label="Défiler / Scroll"><span></span></a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="band wine">
+  <div class="wrap about">
+    <div class="reveal">
+      <h2><span data-l="fr">Créer des ponts entre les langues, les cultures et les institutions</span><span data-l="en">Building bridges between languages, cultures and institutions</span></h2>
+      <p>
+        <span data-l="fr">Formée aux lettres modernes puis à l'ingénierie de projets internationaux, j'allie rédaction, analyse et coopération. De l'Ambassade de la République de Moldova à Paris au journalisme en anglais, je transforme des sujets complexes en contenus clairs et utiles, en six langues.</span>
+        <span data-l="en">Trained in modern literature and then in international project design, I combine writing, analysis and cooperation. From the Embassy of the Republic of Moldova in Paris to journalism in English, I turn complex topics into clear, useful content, in six languages.</span>
+      </p>
+    </div>
+    <ul class="stats reveal">
+      <li><b data-count="6">6</b><span data-l="fr">langues parlées</span><span data-l="en">languages spoken</span></li>
+      <li><b data-count="4">4</b><span data-l="fr">expériences professionnelles</span><span data-l="en">professional roles</span></li>
+      <li><b data-count="6">6</b><span data-l="fr">projets universitaires</span><span data-l="en">university projects</span></li>
+      <li><b data-count="2">2</b><span data-l="fr">certifications internationales</span><span data-l="en">international certifications</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="band">
+  <div class="wrap">
+    <h2 class="reveal"><span data-l="fr">Expérience professionnelle</span><span data-l="en">Professional experience</span></h2>
+    <ol class="timeline">
+      <li class="reveal">
+        <p class="when"><span data-l="fr">Juin – Juillet 2026</span><span data-l="en">June – July 2026</span></p>
+        <h3><span data-l="fr">Stagiaire, Relations bilatérales et coopération politique</span><span data-l="en">Intern, Bilateral Relations and Political Cooperation</span></h3>
+        <p class="org"><span data-l="fr">Ambassade de la République de Moldova en République française · Paris</span><span data-l="en">Embassy of the Republic of Moldova to the French Republic · Paris</span></p>
+        <ul>
+          <li><span data-l="fr">Rédaction de notes d'analyse sur l'actualité internationale à destination de la direction diplomatique, synthétisant des développements politiques complexes en résumés clairs et exploitables.</span><span data-l="en">Wrote analytical notes on international affairs for the diplomatic leadership, distilling complex political developments into clear, actionable summaries.</span></li>
+          <li><span data-l="fr">Préparation de notes d'information sur les tendances économiques et les évolutions politiques en cours.</span><span data-l="en">Prepared briefing notes on economic trends and ongoing political developments.</span></li>
+          <li><span data-l="fr">Appui à la coordination d'événements institutionnels dans le cadre de la coopération économique bilatérale entre la Moldova et la France.</span><span data-l="en">Supported the coordination of institutional events within the bilateral economic cooperation between Moldova and France.</span></li>
+          <li><span data-l="fr">Recherches sur les secteurs stratégiques pertinents pour le développement économique et institutionnel de la République de Moldova.</span><span data-l="en">Researched strategic sectors relevant to the economic and institutional development of the Republic of Moldova.</span></li>
+          <li><span data-l="fr">Co-rédaction d'une feuille de route préliminaire de coopération bilatérale Moldova – France pour 2027-2028.</span><span data-l="en">Co-drafted a preliminary 2027–2028 bilateral cooperation roadmap between Moldova and France.</span></li>
+        </ul>
+      </li>
+      <li class="reveal">
+        <p class="when"><span data-l="fr">Mars 2025 – Avril 2026</span><span data-l="en">March 2025 – April 2026</span></p>
+        <h3><span data-l="fr">Rédactrice journalistique</span><span data-l="en">Journalist and Writer</span></h3>
+        <p class="org"><span data-l="fr">The Indiependent · À distance</span><span data-l="en">The Indiependent · Remote</span></p>
+        <ul>
+          <li><span data-l="fr">Rédaction et publication d'articles en anglais pour un lectorat international, en adaptant le ton, la structure et l'angle au public visé.</span><span data-l="en">Wrote and published English-language articles for an international readership, adapting tone, structure and angle to the audience.</span></li>
+          <li><span data-l="fr">Recherche, vérification et synthèse d'informations issues de multiples sources, dans le respect d'échéances récurrentes.</span><span data-l="en">Researched, fact-checked and synthesised information from multiple sources while meeting recurring deadlines.</span></li>
+        </ul>
+      </li>
+      <li class="reveal">
+        <p class="when"><span data-l="fr">Juin – Août 2024</span><span data-l="en">June – August 2024</span></p>
+        <h3><span data-l="fr">Traductrice</span><span data-l="en">Translator</span></h3>
+        <p class="org"><span data-l="fr">Cabinet d'avocats « Vitalie Caldîba » · République de Moldova</span><span data-l="en">“Vitalie Caldîba” law firm · Republic of Moldova</span></p>
+        <ul>
+          <li><span data-l="fr">Traduction de documents juridiques et administratifs du roumain et du russe vers le français et l'anglais, garantissant la précision terminologique et la fidélité du sens.</span><span data-l="en">Translated legal and administrative documents from Romanian and Russian into French and English, ensuring terminological accuracy and faithful meaning.</span></li>
+        </ul>
+      </li>
+      <li class="reveal">
+        <p class="when"><span data-l="fr">Juin – Août 2023</span><span data-l="en">June – August 2023</span></p>
+        <h3><span data-l="fr">Coordinatrice de communication</span><span data-l="en">Communications Coordinator</span></h3>
+        <p class="org"><span data-l="fr">Cave viticole « Zolotoi Aist » (vin et cognac) · République de Moldova</span><span data-l="en">“Zolotoi Aist” winery (wine and cognac) · Republic of Moldova</span></p>
+        <ul>
+          <li><span data-l="fr">Coordination de la communication et de la logistique pour des événements avec des partenaires internationaux, favorisant les échanges professionnels interculturels.</span><span data-l="en">Coordinated communication and logistics for events with international partners and stakeholders, fostering intercultural professional exchange.</span></li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="band soft">
+  <div class="wrap">
+    <h2 class="reveal"><span data-l="fr">Projets universitaires</span><span data-l="en">University projects</span></h2>
+    <div class="cards">
+      <article class="card reveal">
+        <span class="star">✦</span>
+        <p class="when"><span data-l="fr">Octobre – Décembre 2026</span><span data-l="en">October – December 2026</span></p>
+        <h3><span data-l="fr">Crosstalk, magazine interculturel</span><span data-l="en">Crosstalk, intercultural magazine</span></h3>
+        <p><span data-l="fr">Site éducatif interactif sur la communication interculturelle : community management, prospection et rédaction.</span><span data-l="en">Interactive educational website on intercultural communication: community management, outreach and writing.</span></p>
+      </article>
+      <article class="card reveal">
+        <span class="star">✦</span>
+        <p class="when"><span data-l="fr">Janvier – Décembre 2026</span><span data-l="en">January – December 2026</span></p>
+        <h3>Erasmus+ KA220-HED « AI4TeachEU »</h3>
+        <p><span data-l="fr">Élaboration d'une proposition de projet européen pour accompagner les enseignants dans l'innovation numérique et la pédagogie augmentée par l'IA.</span><span data-l="en">A European project proposal supporting teachers in digital innovation and AI-enhanced pedagogy.</span></p>
+      </article>
+      <article class="card reveal">
+        <span class="star">✦</span>
+        <p class="when"><span data-l="fr">Janvier – Juin 2026</span><span data-l="en">January – June 2026</span></p>
+        <h3><span data-l="fr">Chasse au trésor « L'Europe à Bordeaux »</span><span data-l="en">“Europe in Bordeaux” treasure hunt</span></h3>
+        <p><span data-l="fr">Création d'un concept narratif ludique pour faire découvrir au public les institutions européennes basées à Bordeaux.</span><span data-l="en">A playful, story-driven concept helping the public discover and understand the European institutions based in Bordeaux.</span></p>
+      </article>
+      <article class="card reveal">
+        <span class="star">✦</span>
+        <p class="when"><span data-l="fr">Janvier – Mai 2026</span><span data-l="en">January – May 2026</span></p>
+        <h3><span data-l="fr">Newsletter pour la librairie « The Odyssey »</span><span data-l="en">Newsletter for “The Odyssey” bookshop</span></h3>
+        <p><span data-l="fr">Gestion des outils et du contenu pour développer l'identité de marque et une newsletter engageante d'une entreprise fictive.</span><span data-l="en">Managed the tools and content to build a brand identity and an engaging newsletter for a fictional business.</span></p>
+      </article>
+      <article class="card reveal">
+        <span class="star">✦</span>
+        <p class="when"><span data-l="fr">Janvier – Avril 2026</span><span data-l="en">January – April 2026</span></p>
+        <h3><span data-l="fr">Refonte de l'arborescence d'un site web</span><span data-l="en">Website structure redesign</span></h3>
+        <p><span data-l="fr">Audit, nouvelle arborescence et wireframes Figma pour le site de l'Ambassade de Moldavie en France.</span><span data-l="en">Audit, new site structure and Figma wireframes for the website of the Embassy of Moldova in France.</span></p>
+      </article>
+      <article class="card reveal">
+        <span class="star">✦</span>
+        <p class="when"><span data-l="fr">Février – Mai 2025</span><span data-l="en">February – May 2025</span></p>
+        <h3><span data-l="fr">Magazine « Rouge, à la vie, à l'amor », n° 1</span><span data-l="en">“Rouge, à la vie, à l'amor” magazine, issue 1</span></h3>
+        <p><span data-l="fr">Rédactrice en chef : rédaction et édition d'articles, identité éditoriale et mise en page du magazine.</span><span data-l="en">Editor-in-chief: wrote and edited articles and shaped the magazine's editorial identity and layout.</span></p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORK SAMPLES ============ -->
+<!--
+  HOW TO ADD A SAMPLE
+  - Pictures go in assets/work/<project>/.
+  - Each card opens a <dialog class="case"> further down the page (button data-open="case-id").
+  - Any <button class="shot" data-full="..."> opens its picture full size.
+-->
+<section id="work" class="band">
+  <div class="wrap">
+    <h2 class="reveal"><span data-l="fr">Exemples de réalisations</span><span data-l="en">Work samples</span></h2>
+    <p class="lead reveal"><span data-l="fr">Un aperçu concret de ce que j'ai écrit, conçu et coordonné. Cliquez sur un projet pour en voir le détail.</span><span data-l="en">A concrete look at what I have written, designed and coordinated. Click a project to see the details.</span></p>
+    <div class="filters reveal" role="group" aria-label="Filtrer / Filter">
+      <button type="button" id="f-all" data-filter="all" aria-pressed="true"><span data-l="fr">Tout</span><span data-l="en">All</span></button>
+      <button type="button" id="f-eu" data-filter="eu"  aria-pressed="false"><span data-l="fr">Projets internationaux</span><span data-l="en">International projects</span></button>
+      <button type="button" id="f-digital" data-filter="digital" aria-pressed="false"><span data-l="fr">Digital et UX</span><span data-l="en">Digital and UX</span></button>
+      <button type="button" id="f-press" data-filter="press" aria-pressed="false"><span data-l="fr">Journalisme</span><span data-l="en">Journalism</span></button>
+      <button type="button" id="f-editorial" data-filter="editorial" aria-pressed="false"><span data-l="fr">Édition</span><span data-l="en">Publishing</span></button>
+      <button type="button" id="f-comms" data-filter="comms" aria-pressed="false">Communication</button>
+    </div>
+    <div class="works">
+      <article class="work reveal" data-cat="digital comms">
+        <button class="thumb" type="button" data-open="case-crosstalk"><img src="assets/work/crosstalk/icon.jpg" alt="" loading="lazy"></button>
+        <div class="work-body">
+          <p class="kind"><span data-l="fr">Digital et communication · Oct. – Déc. 2026</span><span data-l="en">Digital and communication · Oct – Dec 2026</span></p>
+          <h3><span data-l="fr">Crosstalk, magazine interculturel interactif</span><span data-l="en">Crosstalk, an interactive intercultural magazine</span></h3>
+          <p><span data-l="fr">Site éducatif avec jeux, quiz, podcast et articles pour apprendre la communication interculturelle. Note de 4/5 sur 29 avis.</span><span data-l="en">An educational website with games, quizzes, a podcast and articles to learn intercultural communication. Rated 4/5 from 29 reviews.</span></p>
+          <button class="go" type="button" data-open="case-crosstalk"><span data-l="fr">Voir le projet</span><span data-l="en">View project</span> →</button>
+        </div>
+      </article>
+      <article class="work reveal" data-cat="eu">
+        <button class="thumb" type="button" data-open="case-ai4teach"><img src="assets/work/ai4teach/slide-01.jpg" alt="" loading="lazy"></button>
+        <div class="work-body">
+          <p class="kind"><span data-l="fr">Projets internationaux · Janv. – Déc. 2026</span><span data-l="en">International projects · Jan – Dec 2026</span></p>
+          <h3><span data-l="fr">Proposition Erasmus+ « AI4TeachEU »</span><span data-l="en">“AI4TeachEU” Erasmus+ proposal</span></h3>
+          <p><span data-l="fr">Partenariat de coopération KA220-HED de 400 000 € : 4 universités, 3 pays, 300 enseignants formés à l'IA.</span><span data-l="en">A €400,000 KA220-HED cooperation partnership: 4 universities, 3 countries, 300 teachers trained in AI.</span></p>
+          <button class="go" type="button" data-open="case-ai4teach"><span data-l="fr">Voir le projet</span><span data-l="en">View project</span> →</button>
+        </div>
+      </article>
+      <article class="work reveal" data-cat="eu comms">
+        <button class="thumb" type="button" data-open="case-geo"><img src="assets/work/geocaching/conception-cover.jpg" alt="" loading="lazy" style="object-position:top"></button>
+        <div class="work-body">
+          <p class="kind"><span data-l="fr">Projets internationaux · Janv. – Juin 2026</span><span data-l="en">International projects · Jan – Jun 2026</span></p>
+          <h3><span data-l="fr">Géocaching « L'Europe à Bordeaux »</span><span data-l="en">“Europe in Bordeaux” geocaching</span></h3>
+          <p><span data-l="fr">Conception d'un parcours européen en 8 étapes, puis réalisation d'un jeu partenaire : QR codes, Gantt, lancement sur Instagram et TikTok.</span><span data-l="en">Designed an 8-stage European trail, then delivered a partner team's game: QR codes, Gantt chart, launch on Instagram and TikTok.</span></p>
+          <button class="go" type="button" data-open="case-geo"><span data-l="fr">Voir le projet</span><span data-l="en">View project</span> →</button>
+        </div>
+      </article>
+      <article class="work reveal" data-cat="comms">
+        <button class="thumb" type="button" data-open="case-newsletter"><img src="assets/work/newsletter/icon.jpg" alt="" loading="lazy"></button>
+        <div class="work-body">
+          <p class="kind"><span data-l="fr">Communication · Janv. – Mai 2026</span><span data-l="en">Communication · Jan – May 2026</span></p>
+          <h3><span data-l="fr">Campagne newsletter « The Odyssey »</span><span data-l="en">“The Odyssey” newsletter campaign</span></h3>
+          <p><span data-l="fr">Identité visuelle, affiche et newsletter Mailchimp ciblée pour une librairie internationale fictive.</span><span data-l="en">Visual identity, poster and a targeted Mailchimp newsletter for a fictional international bookshop.</span></p>
+          <button class="go" type="button" data-open="case-newsletter"><span data-l="fr">Voir le projet</span><span data-l="en">View project</span> →</button>
+        </div>
+      </article>
+      <article class="work reveal" data-cat="digital">
+        <button class="thumb" type="button" data-open="case-embassy"><img src="assets/work/embassy/slide-01.jpg" alt="" loading="lazy"></button>
+        <div class="work-body">
+          <p class="kind"><span data-l="fr">Digital et UX · Janv. – Avr. 2026</span><span data-l="en">Digital and UX · Jan – Apr 2026</span></p>
+          <h3><span data-l="fr">Refonte de l'arborescence d'un site institutionnel</span><span data-l="en">Information architecture redesign of an institutional website</span></h3>
+          <p><span data-l="fr">Audit complet et proposition de refonte du site de l'Ambassade de Moldavie en France : arborescence, wireframes Figma, réseaux sociaux.</span><span data-l="en">Full audit and redesign proposal for the website of the Embassy of Moldova in France: site structure, Figma wireframes, social media.</span></p>
+          <button class="go" type="button" data-open="case-embassy"><span data-l="fr">Voir le projet</span><span data-l="en">View project</span> →</button>
+        </div>
+      </article>
+      <article class="work reveal" data-cat="press">
+        <button class="thumb" type="button" data-open="case-articles"><img src="assets/work/articles/moldova-cover.jpg" alt="" loading="lazy"></button>
+        <div class="work-body">
+          <p class="kind"><span data-l="fr">Journalisme · 2025</span><span data-l="en">Journalism · 2025</span></p>
+          <h3><span data-l="fr">Articles pour The Indiependent</span><span data-l="en">Articles for The Indiependent</span></h3>
+          <p><span data-l="fr">Huit articles en anglais : voyage, critiques de livres et de films, actualité du jeu vidéo.</span><span data-l="en">Eight articles in English: travel, book and film reviews, video game news.</span></p>
+          <button class="go" type="button" data-open="case-articles"><span data-l="fr">Lire les articles</span><span data-l="en">Read the articles</span> →</button>
+        </div>
+      </article>
+      <article class="work reveal" data-cat="editorial">
+        <button class="thumb" type="button" data-open="case-magazine"><img src="assets/work/magazine/p-01.jpg" alt="" loading="lazy" style="object-position:top"></button>
+        <div class="work-body">
+          <p class="kind"><span data-l="fr">Édition · Févr. – Mai 2025</span><span data-l="en">Publishing · Feb – May 2025</span></p>
+          <h3><span data-l="fr">Magazine « Rouge, à la vie, à l'amor », n° 1</span><span data-l="en">“Rouge, à la vie, à l'amor” magazine, issue 1</span></h3>
+          <p><span data-l="fr">Rédactrice en chef d'un magazine culturel de 30 pages. Feuilletez-le comme un vrai livre.</span><span data-l="en">Editor-in-chief of a 30-page culture magazine. Leaf through it like a real book.</span></p>
+          <button class="go" type="button" data-open="case-magazine"><span data-l="fr">Feuilleter le magazine</span><span data-l="en">Read the magazine</span> →</button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section id="education" class="band">
+  <div class="wrap">
+    <h2 class="reveal"><span data-l="fr">Formation</span><span data-l="en">Education</span></h2>
+    <div class="edu">
+      <article class="reveal">
+        <p class="when">2025 – 2027</p>
+        <h3><span data-l="fr">Master Montage de Projets Transfrontaliers et Internationaux (LEA)</span><span data-l="en">Master's in Cross-Border and International Project Management (Applied Foreign Languages)</span></h3>
+        <p class="org">Université Bordeaux Montaigne · <span data-l="fr">Mention Bien</span><span data-l="en">Grade: Bien (with honours)</span></p>
+        <p class="tags">
+          <span data-l="fr">Droit international et européen · Gestion financière et budgétaire · Relations interculturelles · Management stratégique · Coopération et géopolitique · Ingénierie de projet · Mécanismes de coopération européenne · Projets transfrontaliers UE et hors UE · Mobilité internationale (Erasmus+)</span>
+          <span data-l="en">International and European law · Financial and budget management · Intercultural relations · Strategic management · Cooperation and geopolitics · Project engineering · European cooperation mechanisms · EU and non-EU cross-border projects · International mobility (Erasmus+)</span>
+        </p>
+      </article>
+      <article class="reveal">
+        <p class="when">2022 – 2025</p>
+        <h3><span data-l="fr">Licence de Lettres Modernes, Métiers de l'écriture et de l'intermédialité</span><span data-l="en">Bachelor's in Modern Literature, Writing Professions and Intermediality</span></h3>
+        <p class="org">Université Bordeaux Montaigne · <span data-l="fr">Mention Assez Bien</span><span data-l="en">Grade: Assez Bien</span></p>
+        <p class="tags">
+          <span data-l="fr">Recherche documentaire · Textes critiques et discours · Interculturalité et intermédialité</span>
+          <span data-l="en">Documentary research · Critical texts and discourse · Interculturality and intermediality</span>
+        </p>
+      </article>
+      <article class="reveal">
+        <p class="when">2020 – 2022</p>
+        <h3><span data-l="fr">Baccalauréat International (BI)</span><span data-l="en">International Baccalaureate (IB)</span></h3>
+        <p class="org">Le Gymnase Jean Sturm · Strasbourg</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="band wine">
+  <div class="wrap skills">
+    <div class="reveal">
+      <h2><span data-l="fr">Langues</span><span data-l="en">Languages</span></h2>
+      <ul class="bars">
+        <li style="--v:100%"><b><span data-l="fr">Roumain</span><span data-l="en">Romanian</span></b><i><span data-l="fr">Langue maternelle</span><span data-l="en">Native</span></i><s></s></li>
+        <li style="--v:100%"><b><span data-l="fr">Russe</span><span data-l="en">Russian</span></b><i><span data-l="fr">Langue maternelle</span><span data-l="en">Native</span></i><s></s></li>
+        <li style="--v:96%"><b><span data-l="fr">Français</span><span data-l="en">French</span></b><i>C2</i><s></s></li>
+        <li style="--v:96%"><b><span data-l="fr">Anglais</span><span data-l="en">English</span></b><i>C2</i><s></s></li>
+        <li style="--v:34%"><b><span data-l="fr">Espagnol</span><span data-l="en">Spanish</span></b><i>A2</i><s></s></li>
+        <li style="--v:18%"><b><span data-l="fr">Italien</span><span data-l="en">Italian</span></b><i>A1</i><s></s></li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <h2><span data-l="fr">Savoir-faire</span><span data-l="en">Know-how</span></h2>
+      <h3><span data-l="fr">Analyse et recherche</span><span data-l="en">Analysis and research</span></h3>
+      <p class="chips"><span data-l="fr"><i>Notes et briefings</i><i>Recherche indépendante</i><i>Vérification des faits</i><i>Rédaction multilingue</i><i>Traduction juridique RO/RU → FR/EN</i></span><span data-l="en"><i>Notes and briefings</i><i>Independent research</i><i>Fact-checking</i><i>Multilingual writing</i><i>Legal translation RO/RU → FR/EN</i></span></p>
+      <h3><span data-l="fr">Gestion de projet</span><span data-l="en">Project management</span></h3>
+      <p class="chips"><span data-l="fr"><i>Rédaction de projets Erasmus+</i><i>Budget et lots de travail</i><i>Diagramme de Gantt et Kanban</i><i>Analyse d'impact et indicateurs</i><i>Cartographie des parties prenantes</i><i>Plans de communication et de diffusion</i></span><span data-l="en"><i>Erasmus+ proposal writing</i><i>Budgets and work packages</i><i>Gantt charts and Kanban</i><i>Impact analysis and indicators</i><i>Stakeholder mapping</i><i>Communication and dissemination plans</i></span></p>
+      <h3><span data-l="fr">Communication digitale</span><span data-l="en">Digital communication</span></h3>
+      <p class="chips"><span data-l="fr"><i>Community management : Instagram, TikTok, LinkedIn</i><i>Stratégie de contenu et crossposting</i><i>Campagnes newsletter et segmentation</i><i>Audit d'accessibilité et UX</i><i>Arborescence et wireframes</i><i>Direction éditoriale</i></span><span data-l="en"><i>Community management: Instagram, TikTok, LinkedIn</i><i>Content strategy and cross-posting</i><i>Newsletter campaigns and segmentation</i><i>Accessibility and UX audits</i><i>Site structure and wireframing</i><i>Editorial management</i></span></p>
+      <h3><span data-l="fr">Outils numériques et design</span><span data-l="en">Digital and design tools</span></h3>
+      <p class="chips"><i>Microsoft Office</i><i>Canva</i><i>Affinity Suite</i><i>DaVinci Resolve</i><i>WordPress</i><i>Figma</i><i>Mailchimp</i><i>Notion</i><i>CapCut</i><i>Google Sites</i><i>Google Forms</i></p>
+      <h3><span data-l="fr">Qualités relationnelles</span><span data-l="en">Interpersonal skills</span></h3>
+      <p class="chips"><span data-l="fr"><i>Communication interculturelle</i><i>Adaptabilité</i><i>Organisation sous délais serrés</i><i>Travail d'équipe multiculturel</i><i>Pitch et force de persuasion</i><i>Coordination avec des partenaires externes</i><i>Discrétion et protocole diplomatique</i><i>Accueil du public</i><i>Résolution de problèmes</i></span><span data-l="en"><i>Intercultural communication</i><i>Adaptability</i><i>Organised under tight deadlines</i><i>Multicultural teamwork</i><i>Pitching and persuasion</i><i>Coordinating with external partners</i><i>Discretion and diplomatic protocol</i><i>Welcoming and hosting the public</i><i>Problem-solving</i></span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VOLUNTEERING + CERTIFICATIONS ============ -->
+<section class="band">
+  <div class="wrap duo">
+    <div class="reveal">
+      <h2><span data-l="fr">Bénévolat</span><span data-l="en">Volunteering</span></h2>
+      <p class="when"><span data-l="fr">Septembre 2026</span><span data-l="en">September 2026</span></p>
+      <h3>Fabrique de la Diplomatie 2026</h3>
+      <ul class="plain">
+        <li><span data-l="fr">Accueil d'un public diplomatique et varié.</span><span data-l="en">Welcomed diplomatic guests and a diverse public.</span></li>
+        <li><span data-l="fr">Connaissance du protocole diplomatique.</span><span data-l="en">Applied diplomatic protocol.</span></li>
+        <li><span data-l="fr">Formation au travail sous pression et en situation de forte tension.</span><span data-l="en">Trained to work under pressure and in high-tension situations.</span></li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <h2>Certifications</h2>
+      <div class="cert">
+        <b>UNDESA</b>
+        <p><span data-l="fr">Cadres internationaux pour l'intégrité et la lutte anti-corruption : normes de gouvernance et d'intégrité du secteur public.</span><span data-l="en">International frameworks for integrity and anti-corruption: public-sector governance and integrity standards.</span></p>
+      </div>
+      <div class="cert">
+        <b>INFF</b>
+        <p><span data-l="fr">Cadres nationaux de financement intégré, de la théorie à la pratique : stratégie de financement du développement.</span><span data-l="en">Integrated National Financing Frameworks, from theory to practice: development financing strategy.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="band contact">
+  <div class="wrap reveal">
+    <span class="big-star" aria-hidden="true">✦</span>
+    <h2><span data-l="fr">Travaillons ensemble</span><span data-l="en">Let's work together</span></h2>
+    <p><span data-l="fr">Disponible pour un stage de six mois débutant entre janvier et le 1er mars 2027, en coopération internationale, affaires européennes, diplomatie ou communication.</span><span data-l="en">Available for a six-month internship starting between January and 1 March 2027, in international cooperation, European affairs, diplomacy or communication.</span></p>
+    <div class="cta center">
+      <a class="btn primary" href="mailto:ecaterina.vasiloi11@gmail.com">ecaterina.vasiloi11@gmail.com</a>
+      <a class="btn ghost" href="https://muckrack.com/ecaterina-vasiloi-" target="_blank" rel="noopener">Muck Rack ↗</a>
+    </div>
+    <p class="place">✦ Bordeaux, France</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>© 2026 Ecaterina Vasiloi</p>
+</footer>
+
+<!-- ============ PROJECT DETAILS (opened from the work cards) ============ -->
+
+<dialog class="case" id="case-embassy" aria-labelledby="t-embassy">
+  <button class="close" type="button" data-close aria-label="Fermer / Close">×</button>
+  <p class="kind"><span data-l="fr">Digital et UX · Janvier – Avril 2026</span><span data-l="en">Digital and UX · January – April 2026</span></p>
+  <h2 id="t-embassy"><span data-l="fr">Refonte de l'arborescence d'un site institutionnel</span><span data-l="en">Information architecture redesign of an institutional website</span></h2>
+  <p class="meta"><span data-l="fr">Site de l'Ambassade de la République de Moldova en France · En binôme avec Stecy Rousseau · Master 1 MPTI</span><span data-l="en">Website of the Embassy of the Republic of Moldova in France · With Stecy Rousseau · Master's year 1</span></p>
+  <div class="case-grid">
+    <div>
+      <h3><span data-l="fr">Ce que j'ai fait</span><span data-l="en">What I did</span></h3>
+      <ul class="plain">
+        <li><span data-l="fr">Analyse stratégique et communicationnelle : publics cibles, énonciation, scénographie et analyse sémiotique du site.</span><span data-l="en">Strategic and communication analysis: target audiences, voice, layout and semiotic analysis of the site.</span></li>
+        <li><span data-l="fr">Audit d'accessibilité et de performance avec Contrast Checker, EcoIndex, une grille d'audit ergonomique et la checklist Opquast.</span><span data-l="en">Accessibility and performance audit using Contrast Checker, EcoIndex, an ergonomic audit grid and the Opquast checklist.</span></li>
+        <li><span data-l="fr">Nouvelle arborescence en deux versions et wireframes réalisés sur Figma, avec une navigation bilingue FR/EN.</span><span data-l="en">New site structure in two iterations and wireframes built in Figma, with bilingual FR/EN navigation.</span></li>
+        <li><span data-l="fr">Stratégie de community management : audit de Facebook, Instagram et X, ligne éditoriale et axes de storytelling.</span><span data-l="en">Community management strategy: audit of Facebook, Instagram and X, editorial line and storytelling angles.</span></li>
+      </ul>
+      <ul class="figs">
+        <li><b>4</b><span data-l="fr">outils d'audit</span><span data-l="en">audit tools</span></li>
+        <li><b>2</b><span data-l="fr">versions d'arborescence</span><span data-l="en">structure iterations</span></li>
+        <li><b>3</b><span data-l="fr">réseaux sociaux analysés</span><span data-l="en">social networks reviewed</span></li>
+      </ul>
+      <p class="chips"><i>Figma</i><i>Canva</i><i>Google Sheets</i><i>Opquast</i><i>EcoIndex</i></p>
+    </div>
+    <div class="gallery">
+      <button class="shot" type="button" data-full="assets/work/embassy/slide-01.jpg"><img src="assets/work/embassy/slide-01.jpg" alt="Présentation : Ambassade de Moldavie, refonte digitale" loading="lazy"></button>
+      <button class="shot" type="button" data-full="assets/work/embassy/slide-09.jpg"><img src="assets/work/embassy/slide-09.jpg" alt="Les publics cibles du site" loading="lazy"></button>
+      <button class="shot" type="button" data-full="assets/work/embassy/slide-11.jpg"><img src="assets/work/embassy/slide-11.jpg" alt="Audit d'accessibilité : Contrast Checker" loading="lazy"></button>
+      <button class="shot" type="button" data-full="assets/work/embassy/slide-16.jpg"><img src="assets/work/embassy/slide-16.jpg" alt="Arborescence proposée" loading="lazy"></button>
+      <button class="shot" type="button" data-full="assets/work/embassy/slide-17.jpg"><img src="assets/work/embassy/slide-17.jpg" alt="Wireframe réalisé sur Figma" loading="lazy"></button>
+      <button class="shot" type="button" data-full="assets/work/embassy/slide-22.jpg"><img src="assets/work/embassy/slide-22.jpg" alt="Améliorations de la ligne éditoriale et du storytelling" loading="lazy"></button>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="case" id="case-crosstalk" aria-labelledby="t-ct">
+  <button class="close" type="button" data-close aria-label="Fermer / Close">×</button>
+  <p class="kind"><span data-l="fr">Digital et communication · Octobre – Décembre 2026 · Master 2, Management interculturel</span><span data-l="en">Digital and communication · October – December 2026 · Master's year 2, Intercultural Management</span></p>
+  <h2 id="t-ct"><span data-l="fr">Crosstalk, magazine interculturel interactif</span><span data-l="en">Crosstalk, an interactive intercultural magazine</span></h2>
+  <p class="meta"><span data-l="fr">Équipe de 4 · Un site éducatif qui rend concrètes les théories de Hofstede, Trompenaars et Edward T. Hall grâce à des jeux, des quiz, des vidéos, un podcast et des articles.</span><span data-l="en">Team of 4 · An educational website that brings the theories of Hofstede, Trompenaars and Edward T. Hall to life through games, quizzes, videos, a podcast and articles.</span></p>
+  <div class="case-grid">
+    <div>
+      <h3><span data-l="fr">Mes rôles</span><span data-l="en">My roles</span></h3>
+      <ul class="plain">
+        <li><span data-l="fr"><b>Community manager :</b> gestion du compte Instagram et stratégie de diffusion hybride (Instagram, LinkedIn, bouche-à-oreille).</span><span data-l="en"><b>Community manager:</b> ran the Instagram account and a hybrid promotion strategy (Instagram, LinkedIn, word of mouth).</span></li>
+        <li><span data-l="fr"><b>Partenariats et prospection :</b> rédaction d'un pitch pour un enseignant afin de faire utiliser le site par les étudiants de première année, et contact avec l'association LEA de l'université.</span><span data-l="en"><b>Outreach:</b> wrote a pitch to a lecturer so first-year students would use the site, and reached out to the university's LEA student association.</span></li>
+        <li><span data-l="fr"><b>Rédaction :</b> article « Peut-on vraiment connaître une culture par sa cuisine ? ».</span><span data-l="en"><b>Writing:</b> the article “Can you really know a culture through its food?”.</span></li>
+        <li><span data-l="fr"><b>Site web :</b> bêta-testeuse et design graphique, tests sur ordinateur, téléphone et tablette.</span><span data-l="en"><b>Website:</b> beta tester and graphic design, testing on computer, phone and tablet.</span></li>
+      </ul>
+      <ul class="figs">
+        <li><b>4/5</b><span data-l="fr">note moyenne</span><span data-l="en">average rating</span></li>
+        <li><b>29</b><span data-l="fr">avis d'utilisateurs</span><span data-l="en">user reviews</span></li>
+        <li><b>81 %</b><span data-l="fr">de 4 ou 5 étoiles</span><span data-l="en">gave 4 or 5 stars</span></li>
+      </ul>
+      <p class="chips"><i>Google Sites</i><i>Instagram</i><i>LinkedIn</i><i>Google Forms</i></p>
+      <p class="cta">
+        <a class="btn primary" href="https://sites.google.com/view/crosstalked/home-page" target="_blank" rel="noopener"><span data-l="fr">Visiter le site</span><span data-l="en">Visit the website</span> ↗</a>
+        <a class="btn ghost" href="https://www.instagram.com/crosstalk_magazine/" target="_blank" rel="noopener">Instagram ↗</a>
+      </p>
+    </div>
+    <div class="gallery">
+      <button class="shot wide" type="button" data-full="assets/work/crosstalk/identity.jpg"><img src="assets/work/crosstalk/identity.jpg" alt="Identité visuelle de Crosstalk : logo et palette de couleurs" loading="lazy"></button>
+      <button class="shot wide" type="button" data-full="assets/work/crosstalk/instagram.jpg"><img src="assets/work/crosstalk/instagram.jpg" alt="Stories Instagram de lancement de Crosstalk" loading="lazy"></button>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="case" id="case-newsletter" aria-labelledby="t-nl">
+  <button class="close" type="button" data-close aria-label="Fermer / Close">×</button>
+  <p class="kind"><span data-l="fr">Communication · Janvier – Mai 2026</span><span data-l="en">Communication · January – May 2026</span></p>
+  <h2 id="t-nl"><span data-l="fr">Campagne newsletter « The Odyssey »</span><span data-l="en">“The Odyssey” newsletter campaign</span></h2>
+  <p class="meta"><span data-l="fr">En binôme avec Stecy Rousseau · Master 1 MPTI · Une campagne digitale pour une librairie internationale fictive, annonçant la venue de l'autrice Sarah J. Maas.</span><span data-l="en">With Stecy Rousseau · Master's year 1 · A digital campaign for a fictional international bookshop, announcing a visit by author Sarah J. Maas.</span></p>
+  <div class="case-grid">
+    <div>
+      <h3><span data-l="fr">Ce que j'ai fait</span><span data-l="en">What I did</span></h3>
+      <ul class="plain">
+        <li><span data-l="fr">Création de l'identité visuelle sur Affinity : quatre déclinaisons du logo et l'affiche de l'événement.</span><span data-l="en">Created the visual identity in Affinity: four logo variants and the event poster.</span></li>
+        <li><span data-l="fr">Rédaction de la newsletter : rencontre avec l'autrice, lancement de livre et club de lecture.</span><span data-l="en">Wrote the newsletter: author meet-and-greet, book launch and book club.</span></li>
+        <li><span data-l="fr">Paramétrage de Mailchimp, formulaire d'inscription et intégration du contenu.</span><span data-l="en">Set up Mailchimp, the sign-up form and the content integration.</span></li>
+        <li><span data-l="fr">Segmentation de l'audience : envoi ciblé aux lecteurs de fantasy habitant Pessac, les plus susceptibles de venir à l'événement.</span><span data-l="en">Audience segmentation: targeted the fantasy readers living in Pessac, the most likely to attend.</span></li>
+        <li><span data-l="fr">Promotion de la newsletter sur les réseaux sociaux.</span><span data-l="en">Promoted the newsletter on social media.</span></li>
+      </ul>
+      <ul class="figs">
+        <li><b>4</b><span data-l="fr">déclinaisons du logo</span><span data-l="en">logo variants</span></li>
+        <li><b>13</b><span data-l="fr">abonnés ciblés sur 20</span><span data-l="en">of 20 subscribers targeted</span></li>
+        <li><b>1</b><span data-l="fr">campagne envoyée</span><span data-l="en">campaign sent</span></li>
+      </ul>
+      <p class="chips"><i>Mailchimp</i><i>Affinity</i><i><span data-l="fr">Segmentation</span><span data-l="en">Segmentation</span></i></p>
+      <p class="cta"><a class="btn primary" href="https://mailchi.mp/5657abbd3363/lai-transfrontalier" target="_blank" rel="noopener"><span data-l="fr">Voir la newsletter en ligne</span><span data-l="en">View the newsletter online</span> ↗</a></p>
+    </div>
+    <div class="gallery">
+      <button class="shot" type="button" data-full="assets/work/newsletter/flyer.jpg"><img src="assets/work/newsletter/flyer.jpg" alt="Affiche de l'événement réalisée sur Affinity" loading="lazy" style="object-position:top"></button>
+      <button class="shot" type="button" data-full="assets/work/newsletter/logo.jpg"><img src="assets/work/newsletter/logo.jpg" alt="Logo de la librairie The Odyssey" loading="lazy" style="object-fit:contain;background:#fff"></button>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="case" id="case-ai4teach" aria-labelledby="t-ai">
+  <button class="close" type="button" data-close aria-label="Fermer / Close">×</button>
+  <p class="kind"><span data-l="fr">Projets internationaux · Erasmus+ KA220-HED · Janvier – Décembre 2026</span><span data-l="en">International projects · Erasmus+ KA220-HED · January – December 2026</span></p>
+  <h2 id="t-ai"><span data-l="fr">Proposition Erasmus+ « AI4TeachEU »</span><span data-l="en">“AI4TeachEU” Erasmus+ proposal</span></h2>
+  <p class="meta"><span data-l="fr">En binôme avec Stecy Rousseau · Un partenariat de coopération pour former 300 enseignants universitaires à un usage éthique et pédagogique de l'IA.</span><span data-l="en">With Stecy Rousseau · A cooperation partnership to train 300 university teachers to use AI ethically and pedagogically.</span></p>
+  <div class="case-grid">
+    <div>
+      <h3><span data-l="fr">Ce que nous avons construit</span><span data-l="en">What we built</span></h3>
+      <ul class="plain">
+        <li><span data-l="fr"><b>Fiche projet :</b> consortium de 4 universités (Bordeaux Montaigne en coordinatrice, KTH, Barcelone, Complutense), objectifs à l'horizon 2029, 12 modules hybrides et 5 lots de travail.</span><span data-l="en"><b>Project fact sheet:</b> a 4-university consortium (Bordeaux Montaigne as coordinator, KTH, Barcelona, Complutense), objectives to 2029, 12 hybrid modules and 5 work packages.</span></li>
+        <li><span data-l="fr"><b>Budget :</b> répartition des 400 000 € par partenaire et par lot, environ 120 000 € de cofinancement en nature, et un coût par enseignant formé bien inférieur au marché.</span><span data-l="en"><b>Budget:</b> €400,000 split by partner and work package, about €120,000 in-kind co-financing, and a cost per trained teacher well below market rates.</span></li>
+        <li><span data-l="fr"><b>Outil d'analyse d'impact :</b> cartographie des parties prenantes, effets aux niveaux individuel, institutionnel et systémique, indicateurs, cibles et calendrier de mesure.</span><span data-l="en"><b>Impact analysis tool:</b> stakeholder map, effects at individual, institutional and systemic levels, indicators, targets and a measurement calendar.</span></li>
+        <li><span data-l="fr"><b>Plan de communication et de diffusion :</b> trois phases (sensibilisation, compréhension, action), actions, publics, canaux et pérennisation après la subvention.</span><span data-l="en"><b>Communication and dissemination plan:</b> three phases (awareness, understanding, action), actions, audiences, channels and use of results after the grant.</span></li>
+      </ul>
+      <ul class="figs">
+        <li><b><span data-l="fr">400 k€</span><span data-l="en">€400k</span></b><span data-l="fr">subvention européenne</span><span data-l="en">EU grant</span></li>
+        <li><b>4</b><span data-l="fr">universités, 3 pays</span><span data-l="en">universities, 3 countries</span></li>
+        <li><b>300</b><span data-l="fr">enseignants formés</span><span data-l="en">teachers trained</span></li>
+      </ul>
+      <p class="chips"><i>Erasmus+</i><i><span data-l="fr">Montage budgétaire</span><span data-l="en">Budget design</span></i><i><span data-l="fr">Analyse d'impact</span><span data-l="en">Impact analysis</span></i><i><span data-l="fr">Parties prenantes</span><span data-l="en">Stakeholder mapping</span></i></p>
+    </div>
+    <div class="gallery">
+      <button class="shot" type="button" data-full="assets/work/ai4teach/slide-01.jpg"><img src="assets/work/ai4teach/slide-01.jpg" alt="AI4TeachEU, partenariat de coopération Erasmus+ KA220-HED" loading="lazy"></button>
+      <button class="shot" type="button" data-full="assets/work/ai4teach/slide-02.jpg"><img src="assets/work/ai4teach/slide-02.jpg" alt="Le projet en un coup d'œil" loading="lazy"></button>
+      <button class="shot" type="button" data-full="assets/work/ai4teach/slide-05.jpg"><img src="assets/work/ai4teach/slide-05.jpg" alt="Un consortium de quatre universités" loading="lazy"></button>
+      <button class="shot" type="button" data-full="assets/work/ai4teach/slide-09.jpg"><img src="assets/work/ai4teach/slide-09.jpg" alt="Cinq lots de travail, 400 000 €" loading="lazy"></button>
+      <button class="shot" type="button" data-full="assets/work/ai4teach/slide-16.jpg"><img src="assets/work/ai4teach/slide-16.jpg" alt="Effets à trois niveaux" loading="lazy"></button>
+      <button class="shot" type="button" data-full="assets/work/ai4teach/slide-24.jpg"><img src="assets/work/ai4teach/slide-24.jpg" alt="Plan de communication en trois phases" loading="lazy"></button>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="case" id="case-geo" aria-labelledby="t-geo">
+  <button class="close" type="button" data-close aria-label="Fermer / Close">×</button>
+  <p class="kind"><span data-l="fr">Projets internationaux · Janvier – Juin 2026</span><span data-l="en">International projects · January – June 2026</span></p>
+  <h2 id="t-geo"><span data-l="fr">Géocaching « L'Europe à Bordeaux »</span><span data-l="en">“Europe in Bordeaux” geocaching</span></h2>
+  <p class="meta"><span data-l="fr">Équipe de 4 étudiantes internationales · Cours de pilotage de projet, Master 1 MPTI</span><span data-l="en">Team of 4 international students · Project management course, Master's year 1</span></p>
+  <div class="case-grid">
+    <div>
+      <h3><span data-l="fr">1. Conception</span><span data-l="en">1. Design</span></h3>
+      <p><span data-l="fr">Un parcours urbain de 8 étapes (3,4 km, environ 46 min) pour faire découvrir les lieux européens et internationaux de Bordeaux : de la place de l'Ukraine au consulat d'Allemagne, en passant par la Maison de l'Europe, l'Institut Cervantes et les consulats. Énigmes, règlement du jeu et planning de mise en place.</span><span data-l="en">An 8-stage city trail (3.4 km, about 46 minutes) through Bordeaux's European and international landmarks: from Place de l'Ukraine to the German consulate, via the Maison de l'Europe, the Instituto Cervantes and the consulates. Riddles, game rules and a roll-out plan.</span></p>
+      <h3><span data-l="fr">2. Réalisation</span><span data-l="en">2. Delivery</span></h3>
+      <ul class="plain">
+        <li><span data-l="fr">Mise en œuvre du parcours d'une équipe partenaire, « Les Femmes internationales de Bordeaux », du 1er au 22 avril 2026.</span><span data-l="en">Delivered a partner team's trail, “The International Women of Bordeaux”, from 1 to 22 April 2026.</span></li>
+        <li><span data-l="fr">Co-responsable du pôle technique : création des sites et génération des QR codes, pose des caches et tests sur le terrain.</span><span data-l="en">Co-led the technical side: built the web pages, generated the QR codes, placed the caches and ran field tests.</span></li>
+        <li><span data-l="fr">Planification sur Notion avec un diagramme de Gantt et un tableau Kanban.</span><span data-l="en">Planned the work in Notion with a Gantt chart and a Kanban board.</span></li>
+        <li><span data-l="fr">Lancement sur Instagram et TikTok avec une stratégie de crossposting.</span><span data-l="en">Launched on Instagram and TikTok with a cross-posting strategy.</span></li>
+      </ul>
+      <ul class="figs">
+        <li><b>18 879</b><span data-l="fr">vues sur les réseaux</span><span data-l="en">social media views</span></li>
+        <li><b>494</b><span data-l="fr">mentions J'aime</span><span data-l="en">likes</span></li>
+        <li><b>98</b><span data-l="fr">partages</span><span data-l="en">shares</span></li>
+      </ul>
+      <p class="chips"><i>Notion</i><i>Google Sites</i><i>QR codes</i><i>Instagram</i><i>TikTok</i></p>
+    </div>
+    <div class="gallery">
+      <button class="shot wide" type="button" data-full="assets/work/geocaching/route-map.jpg"><img src="assets/work/geocaching/route-map.jpg" alt="Le tracé du parcours dans Bordeaux" loading="lazy"></button>
+      <button class="shot" type="button" data-full="assets/work/geocaching/conception-cover.jpg"><img src="assets/work/geocaching/conception-cover.jpg" alt="Dossier de conception « L'Europe à Bordeaux »" loading="lazy" style="object-position:top"></button>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="case book-case" id="case-magazine" aria-labelledby="t-mag">
+  <button class="close" type="button" data-close aria-label="Fermer / Close">×</button>
+  <p class="kind"><span data-l="fr">Édition · Février – Mai 2025 · Université Bordeaux Montaigne</span><span data-l="en">Publishing · February – May 2025 · Université Bordeaux Montaigne</span></p>
+  <h2 id="t-mag"><span data-l="fr">« Rouge, à la vie, à l'amor », n° 1</span><span data-l="en">“Rouge, à la vie, à l'amor”, issue 1</span></h2>
+  <p class="meta"><span data-l="fr">Rédactrice en chef : ligne éditoriale, éditorial, rédaction et édition d'articles, mise en page. Avec Naia Itoiz, Carla Vicentini et Léa Gonzalez.</span><span data-l="en">Editor-in-chief: editorial line, editor's letter, writing and editing articles, layout. With Naia Itoiz, Carla Vicentini and Léa Gonzalez.</span></p>
+  <div class="book-stage"><div id="book"></div></div>
+  <div class="book-bar">
+    <button type="button" id="book-prev" aria-label="Page précédente / Previous page">←</button>
+    <span id="book-count" aria-live="polite">1 / 30</span>
+    <button type="button" id="book-next" aria-label="Page suivante / Next page">→</button>
+  </div>
+  <p class="hint"><span data-l="fr">Cliquez sur un coin, faites glisser une page ou utilisez les flèches du clavier.</span><span data-l="en">Click a corner, drag a page or use the arrow keys.</span></p>
+</dialog>
+
+<dialog class="case" id="case-articles" aria-labelledby="t-art">
+  <button class="close" type="button" data-close aria-label="Fermer / Close">×</button>
+  <p class="kind"><span data-l="fr">Journalisme · Mars 2025 – Avril 2026</span><span data-l="en">Journalism · March 2025 – April 2026</span></p>
+  <h2 id="t-art"><span data-l="fr">Articles pour The Indiependent</span><span data-l="en">Articles for The Indiependent</span></h2>
+  <p class="meta"><span data-l="fr">Rédactrice pour un média britannique en ligne, en anglais. Sujets choisis, recherchés et vérifiés en autonomie, publiés à un rythme régulier.</span><span data-l="en">Writer for a UK online publication, in English. Topics pitched, researched and fact-checked independently, published on a regular schedule.</span></p>
+  <ol class="articles">
+    <li><p class="when">27/10/2025 · <span data-l="fr">Livres</span><span data-l="en">Books</span></p><h3>Book Review: Mary Ventura and the Ninth Kingdom // Sylvia Plath</h3><p class="links"><a href="https://www.indiependent.co.uk/book-review-mary-ventura-and-the-ninth-kingdom-sylvia-plath/" target="_blank" rel="noopener"><span data-l="fr">Lire en ligne</span><span data-l="en">Read online</span> ↗</a><a href="assets/work/articles/mary-ventura-review.pdf" target="_blank" rel="noopener">PDF ↗</a></p></li>
+    <li><p class="when">07/07/2025 · <span data-l="fr">Jeu vidéo</span><span data-l="en">Gaming</span></p><h3>Resident Evil: Survival Unit, a new game from Aniplex and JOYCITY</h3><p class="links"><a href="https://www.indiependent.co.uk/resident-evil-survival-unit-a-new-game-from-aniplex-and-joycity/" target="_blank" rel="noopener"><span data-l="fr">Lire en ligne</span><span data-l="en">Read online</span> ↗</a><a href="assets/work/articles/resident-evil-survival-unit.pdf" target="_blank" rel="noopener">PDF ↗</a></p></li>
+    <li><p class="when">25/06/2025 · <span data-l="fr">Cinéma</span><span data-l="en">Film</span></p><h3>‘Ballerina’ Review: A Visually Stunning Misfire</h3><p class="links"><a href="https://www.indiependent.co.uk/ballerina-review-a-visually-stunning-misfire/" target="_blank" rel="noopener"><span data-l="fr">Lire en ligne</span><span data-l="en">Read online</span> ↗</a><a href="assets/work/articles/ballerina-review.pdf" target="_blank" rel="noopener">PDF ↗</a></p></li>
+    <li><p class="when">23/06/2025 · <span data-l="fr">Jeu vidéo, analyse</span><span data-l="en">Gaming, feature</span></p><h3>PS2 Remakes: Cashing in on Nostalgia</h3><p class="links"><a href="https://www.indiependent.co.uk/ps2-remakes-cashing-in-on-nostalgia/" target="_blank" rel="noopener"><span data-l="fr">Lire en ligne</span><span data-l="en">Read online</span> ↗</a><a href="assets/work/articles/ps2-remakes.pdf" target="_blank" rel="noopener">PDF ↗</a></p></li>
+    <li><p class="when">23/05/2025 · <span data-l="fr">Voyage</span><span data-l="en">Travel</span></p><h3>Travelling to: The Republic of Moldova</h3><p class="links"><a href="https://www.indiependent.co.uk/travelling-to-the-republic-of-moldova/" target="_blank" rel="noopener"><span data-l="fr">Lire en ligne</span><span data-l="en">Read online</span> ↗</a><a href="assets/work/articles/travelling-to-moldova.pdf" target="_blank" rel="noopener">PDF ↗</a></p></li>
+    <li><p class="when">28/04/2025 · <span data-l="fr">Livres</span><span data-l="en">Books</span></p><h3>Before the Coffee Gets Cold: Finding Closure at the Bottom of a Cup</h3><p class="links"><a href="https://www.indiependent.co.uk/before-the-coffee-gets-cold-finding-closure-at-the-bottom-of-a-cup/" target="_blank" rel="noopener"><span data-l="fr">Lire en ligne</span><span data-l="en">Read online</span> ↗</a><a href="assets/work/articles/before-the-coffee-gets-cold.pdf" target="_blank" rel="noopener">PDF ↗</a></p></li>
+    <li><p class="when">28/04/2025 · <span data-l="fr">Jeu vidéo</span><span data-l="en">Gaming</span></p><h3>Resident Evil 4 Remake: A record-breaking success for the franchise</h3><p class="links"><a href="https://www.indiependent.co.uk/resident-evil-4-remake-a-record-breaking-success-for-the-franchise/" target="_blank" rel="noopener"><span data-l="fr">Lire en ligne</span><span data-l="en">Read online</span> ↗</a><a href="assets/work/articles/resident-evil-4-remake.pdf" target="_blank" rel="noopener">PDF ↗</a></p></li>
+    <li><p class="when">07/04/2025 · <span data-l="fr">Jeu vidéo</span><span data-l="en">Gaming</span></p><h3>InZOI has sold one million copies after just one week in Early Access on Steam</h3><p class="links"><a href="https://www.indiependent.co.uk/inzoi-has-sold-one-million-copies-after-just-one-week-in-early-access-on-steam/" target="_blank" rel="noopener"><span data-l="fr">Lire en ligne</span><span data-l="en">Read online</span> ↗</a><a href="assets/work/articles/inzoi-one-million.pdf" target="_blank" rel="noopener">PDF ↗</a></p></li>
+  </ol>
+  <p class="cta"><a class="btn ghost" href="https://muckrack.com/ecaterina-vasiloi-" target="_blank" rel="noopener"><span data-l="fr">Tous mes articles sur Muck Rack</span><span data-l="en">All my articles on Muck Rack</span> ↗</a></p>
+</dialog>
+
+<dialog class="lightbox" id="lightbox">
+  <button class="close" type="button" id="lb-close" aria-label="Fermer / Close">×</button>
+  <img id="lb-img" alt="">
+  <p id="lb-cap"></p>
+</dialog>
+
+<script src="vendor/page-flip.browser.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
