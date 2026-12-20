@@ -24,6 +24,7 @@
     <a href="#about"><span data-l="fr">À propos</span><span data-l="en">About</span></a>
     <a href="#experience"><span data-l="fr">Expérience</span><span data-l="en">Experience</span></a>
     <a href="#projects"><span data-l="fr">Projets</span><span data-l="en">Projects</span></a>
+    <a href="#work"><span data-l="fr">Réalisations</span><span data-l="en">Work</span></a>
     <a href="#education"><span data-l="fr">Formation</span><span data-l="en">Education</span></a>
     <a href="#skills"><span data-l="fr">Compétences</span><span data-l="en">Skills</span></a>
     <a href="#contact">Contact</a>
@@ -132,7 +133,7 @@
 </section>
 
 <!-- ============ PROJECTS ============ -->
-<section id="projects" class="band deep">
+<section id="projects" class="band soft">
   <div class="wrap">
     <h2 class="reveal"><span data-l="fr">Projets universitaires</span><span data-l="en">University projects</span></h2>
     <div class="cards">
@@ -159,6 +160,79 @@
         <p class="when"><span data-l="fr">Février – Mai 2025</span><span data-l="en">February – May 2025</span></p>
         <h3><span data-l="fr">Magazine « AMOR », première édition</span><span data-l="en">“AMOR” magazine, first issue</span></h3>
         <p><span data-l="fr">Rédactrice en chef : rédaction et édition d'articles, identité éditoriale et mise en page du magazine.</span><span data-l="en">Editor-in-chief: wrote and edited articles and shaped the magazine's editorial identity and layout.</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORK SAMPLES ============ -->
+<!--
+  HOW TO ADD A SAMPLE
+  1. Put the picture in assets/work/ (for example assets/work/amor-cover.jpg).
+  2. Copy one <article class="work"> block and set data-cat to: press, editorial, comms or eu.
+  3. Replace the <div class="thumb cover">…</div> with:
+       <button class="thumb" type="button" data-full="assets/work/amor-cover.jpg">
+         <img src="assets/work/amor-cover.jpg" alt="Couverture du magazine AMOR" loading="lazy">
+       </button>
+     Clicking the picture opens it full size.
+  4. For an article or a PDF, use a link:  <a class="go" href="assets/work/file.pdf" target="_blank" rel="noopener">…</a>
+-->
+<section id="work" class="band">
+  <div class="wrap">
+    <h2 class="reveal"><span data-l="fr">Exemples de réalisations</span><span data-l="en">Work samples</span></h2>
+    <p class="lead reveal"><span data-l="fr">Un aperçu concret de ce que j'ai écrit, conçu et coordonné.</span><span data-l="en">A concrete look at what I have written, designed and coordinated.</span></p>
+    <div class="filters reveal" role="group" aria-label="Filtrer / Filter">
+      <button type="button" id="f-all" data-filter="all" aria-pressed="true"><span data-l="fr">Tout</span><span data-l="en">All</span></button>
+      <button type="button" id="f-press" data-filter="press" aria-pressed="false"><span data-l="fr">Journalisme</span><span data-l="en">Journalism</span></button>
+      <button type="button" id="f-editorial" data-filter="editorial" aria-pressed="false"><span data-l="fr">Édition</span><span data-l="en">Publishing</span></button>
+      <button type="button" id="f-comms" data-filter="comms" aria-pressed="false">Communication</button>
+      <button type="button" id="f-eu" data-filter="eu" aria-pressed="false"><span data-l="fr">Projets européens</span><span data-l="en">European projects</span></button>
+    </div>
+    <div class="works">
+      <article class="work reveal" data-cat="press">
+        <div class="thumb cover">The Indiependent</div>
+        <div class="work-body">
+          <p class="kind"><span data-l="fr">Journalisme</span><span data-l="en">Journalism</span></p>
+          <h3><span data-l="fr">Articles publiés en anglais</span><span data-l="en">Published articles in English</span></h3>
+          <p><span data-l="fr">Articles rédigés pour un lectorat international entre 2025 et 2026.</span><span data-l="en">Articles written for an international readership in 2025 and 2026.</span></p>
+          <a class="go" href="https://muckrack.com/ecaterina-vasiloi-" target="_blank" rel="noopener"><span data-l="fr">Lire les articles</span><span data-l="en">Read the articles</span> ↗</a>
+        </div>
+      </article>
+      <article class="work reveal" data-cat="editorial">
+        <div class="thumb cover">AMOR</div>
+        <div class="work-body">
+          <p class="kind"><span data-l="fr">Édition</span><span data-l="en">Publishing</span></p>
+          <h3><span data-l="fr">Magazine « AMOR », n° 1</span><span data-l="en">“AMOR” magazine, issue 1</span></h3>
+          <p><span data-l="fr">Rédactrice en chef : ligne éditoriale, articles et mise en page.</span><span data-l="en">Editor-in-chief: editorial line, articles and layout.</span></p>
+          <p class="soon"><span data-l="fr">✦ Pages à venir</span><span data-l="en">✦ Pages coming soon</span></p>
+        </div>
+      </article>
+      <article class="work reveal" data-cat="comms">
+        <div class="thumb cover">The Odyssey</div>
+        <div class="work-body">
+          <p class="kind">Communication</p>
+          <h3><span data-l="fr">Newsletter de librairie</span><span data-l="en">Bookshop newsletter</span></h3>
+          <p><span data-l="fr">Identité de marque et newsletter pour une librairie fictive.</span><span data-l="en">Brand identity and newsletter for a fictional bookshop.</span></p>
+          <p class="soon"><span data-l="fr">✦ Aperçu à venir</span><span data-l="en">✦ Preview coming soon</span></p>
+        </div>
+      </article>
+      <article class="work reveal" data-cat="eu">
+        <div class="thumb cover">AI4TeachEU</div>
+        <div class="work-body">
+          <p class="kind"><span data-l="fr">Projets européens</span><span data-l="en">European projects</span></p>
+          <h3><span data-l="fr">Proposition Erasmus+ KA220-HED</span><span data-l="en">Erasmus+ KA220-HED proposal</span></h3>
+          <p><span data-l="fr">Projet européen sur l'innovation numérique et la pédagogie augmentée par l'IA.</span><span data-l="en">European project on digital innovation and AI-enhanced teaching.</span></p>
+          <p class="soon"><span data-l="fr">✦ Extraits à venir</span><span data-l="en">✦ Excerpts coming soon</span></p>
+        </div>
+      </article>
+      <article class="work reveal" data-cat="eu">
+        <div class="thumb cover">L'Europe à Bordeaux</div>
+        <div class="work-body">
+          <p class="kind"><span data-l="fr">Projets européens</span><span data-l="en">European projects</span></p>
+          <h3><span data-l="fr">Chasse au trésor européenne</span><span data-l="en">European treasure hunt</span></h3>
+          <p><span data-l="fr">Parcours ludique à la découverte des institutions européennes de Bordeaux.</span><span data-l="en">A playful trail discovering the European institutions in Bordeaux.</span></p>
+          <p class="soon"><span data-l="fr">✦ Visuels à venir</span><span data-l="en">✦ Visuals coming soon</span></p>
+        </div>
       </article>
     </div>
   </div>
@@ -266,8 +340,14 @@
 </main>
 
 <footer class="foot">
-  <p>© 2026 Ecaterina Vasiloi · <span data-l="fr">Fait sous les étoiles à Bordeaux</span><span data-l="en">Made under the stars in Bordeaux</span></p>
+  <p>© 2026 Ecaterina Vasiloi</p>
 </footer>
+
+<dialog class="lightbox" id="lightbox">
+  <button class="close" type="button" id="lb-close" aria-label="Fermer / Close">×</button>
+  <img id="lb-img" alt="">
+  <p id="lb-cap"></p>
+</dialog>
 
 <script src="script.js"></script>
 </body>

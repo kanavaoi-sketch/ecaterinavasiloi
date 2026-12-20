@@ -64,12 +64,38 @@
     });
   });
 
+  /* ---------- Work samples: filters ---------- */
+  const filterBtns = [...document.querySelectorAll("[data-filter]")];
+  filterBtns.forEach(btn => btn.addEventListener("click", () => {
+    const f = btn.dataset.filter;
+    filterBtns.forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+    document.querySelectorAll(".work").forEach(w => {
+      w.hidden = f !== "all" && w.dataset.cat !== f;
+      if (!w.hidden) w.classList.add("in");
+    });
+  }));
+
+  /* ---------- Work samples: picture viewer ---------- */
+  const lb = document.getElementById("lightbox");
+  const lbImg = document.getElementById("lb-img");
+  const lbCap = document.getElementById("lb-cap");
+  document.querySelectorAll(".thumb[data-full]").forEach(t => t.addEventListener("click", () => {
+    const img = t.querySelector("img");
+    lbImg.src = t.dataset.full;
+    lbImg.alt = img ? img.alt : "";
+    const title = t.closest(".work")?.querySelector("h3");
+    lbCap.textContent = title ? title.innerText : "";
+    if (lb.showModal) lb.showModal();
+  }));
+  document.getElementById("lb-close").addEventListener("click", () => lb.close());
+  lb.addEventListener("click", e => { if (e.target === lb) lb.close(); });
+
   /* ---------- Starry sky ---------- */
   const sky = document.getElementById("sky");
   const ctx = sky.getContext("2d");
   let W = 0, H = 0, dpr = 1, stars = [], shooting = [];
   const mouse = { x: -999, y: -999 };
-  const tints = ["255,246,230", "243,217,177", "255,200,210", "255,255,255"];
+  const tints = ["122,21,48", "168,122,61", "168,50,79", "196,150,90"];
 
   function resize() {
     dpr = Math.min(devicePixelRatio || 1, 2);
@@ -93,7 +119,7 @@
     // four-point star for the brightest stars
     ctx.save();
     ctx.globalAlpha = alpha;
-    ctx.fillStyle = "#f3d9b1";
+    ctx.fillStyle = "#b8894a";
     ctx.beginPath();
     ctx.moveTo(x, y - size);
     ctx.quadraticCurveTo(x, y, x + size, y);
@@ -113,7 +139,7 @@
       // gentle parallax with scroll, wrapping vertically
       let y = (s.y - scroll * s.depth * 0.25) % H;
       if (y < 0) y += H;
-      const a = 0.35 + 0.65 * (0.5 + 0.5 * Math.sin(t * s.speed + s.phase));
+      const a = 0.18 + 0.5 * (0.5 + 0.5 * Math.sin(t * s.speed + s.phase));
       ctx.beginPath();
       ctx.fillStyle = `rgba(${s.tint},${a})`;
       ctx.arc(s.x, y, s.r, 0, Math.PI * 2);
@@ -130,7 +156,7 @@
         const dx = near[i][0] - near[j][0], dy = near[i][1] - near[j][1];
         const d = Math.hypot(dx, dy);
         if (d < 95) {
-          ctx.strokeStyle = `rgba(243,217,177,${0.35 * (1 - d / 95)})`;
+          ctx.strokeStyle = `rgba(122,21,48,${0.3 * (1 - d / 95)})`;
           ctx.beginPath();
           ctx.moveTo(near[i][0], near[i][1]);
           ctx.lineTo(near[j][0], near[j][1]);
@@ -150,8 +176,8 @@
       const hx = s.x - k, hy = s.y + k * 0.45;
       const g = ctx.createLinearGradient(hx, hy, hx + len, hy - len * 0.45);
       const fade = Math.sin(s.life * Math.PI);
-      g.addColorStop(0, `rgba(255,246,230,${fade})`);
-      g.addColorStop(1, "rgba(255,246,230,0)");
+      g.addColorStop(0, `rgba(122,21,48,${fade * 0.7})`);
+      g.addColorStop(1, "rgba(122,21,48,0)");
       ctx.strokeStyle = g;
       ctx.lineWidth = 1.4;
       ctx.beginPath();
