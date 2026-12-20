@@ -120,6 +120,7 @@ main {
   transition: transform .2s, background .2s, box-shadow .2s, border-color .2s;
   overflow-wrap: anywhere; text-align: center;
 }
+.btn .ico { width: 1em; height: 1em; flex: none; }
 .btn:hover { transform: translateY(-2px); }
 .btn.primary { background: var(--bordeaux); color: var(--cream); box-shadow: 0 10px 26px -12px var(--bordeaux); }
 .btn.primary:hover { background: var(--wine); box-shadow: 0 14px 30px -12px var(--bordeaux); }
