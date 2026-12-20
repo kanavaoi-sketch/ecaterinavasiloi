@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ecaterina Vasiloi</title>
+<meta name="claude:search" content="A bilingual French and English personal portfolio site presenting a CV: experience, education, university projects, languages and skills. Dark wine-red night sky with twinkling, animated stars, a portrait, a timeline and project cards. A personal website, online resume or CV page with a language switch.">
+<meta name="description" content="Ecaterina Vasiloi : projets internationaux, coopération transfrontalière, diplomatie et rédaction multilingue. International projects, cross-border cooperation, diplomacy and multilingual writing.">
+<meta property="og:title" content="Ecaterina Vasiloi">
+<meta property="og:image" content="assets/ecaterina.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237a1530'/%3E%3Cpath d='M16 5l2.6 8.4L27 16l-8.4 2.6L16 27l-2.6-8.4L5 16l8.4-2.6z' fill='%23f3d9b1'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Ecaterina Vasiloi">EV <span class="spark">✦</span></a>
+  <nav class="links" aria-label="Navigation">
+    <a href="#about"><span data-l="fr">À propos</span><span data-l="en">About</span></a>
+    <a href="#experience"><span data-l="fr">Expérience</span><span data-l="en">Experience</span></a>
+    <a href="#projects"><span data-l="fr">Projets</span><span data-l="en">Projects</span></a>
+    <a href="#education"><span data-l="fr">Formation</span><span data-l="en">Education</span></a>
+    <a href="#skills"><span data-l="fr">Compétences</span><span data-l="en">Skills</span></a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Langue / Language">
+    <button type="button" id="btn-fr" data-set="fr">FR</button>
+    <button type="button" id="btn-en" data-set="en">EN</button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-text">
+    <p class="kicker">
+      <span data-l="fr">Bonjour, je suis</span><span data-l="en">Hello, I'm</span>
+    </p>
+    <h1>Ecaterina<br><em>Vasiloi</em></h1>
+    <p class="role">
+      <span data-l="fr">Étudiante en Master Montage de Projets Transfrontaliers et Internationaux</span>
+      <span data-l="en">Master's student in Cross-Border and International Project Management</span>
+    </p>
+    <p class="pill"><span class="dot"></span>
+      <span data-l="fr">En recherche d'un stage de six mois à partir de janvier 2027</span>
+      <span data-l="en">Looking for a six-month internship starting January 2027</span>
+    </p>
+    <div class="cta">
+      <a class="btn primary" href="#contact"><span data-l="fr">Me contacter</span><span data-l="en">Get in touch</span></a>
+      <a class="btn ghost" href="https://muckrack.com/ecaterina-vasiloi-" target="_blank" rel="noopener">
+        <span data-l="fr">Portfolio journalistique</span><span data-l="en">Writing portfolio</span> ↗</a>
+    </div>
+    <p class="place">✦ Bordeaux, France</p>
+  </div>
+  <figure class="portrait">
+    <div class="orbit" aria-hidden="true"><span>✦</span></div>
+    <div class="orbit two" aria-hidden="true"><span>✧</span></div>
+    <img src="assets/ecaterina.jpg" alt="Portrait d'Ecaterina Vasiloi" width="600" height="724">
+  </figure>
+  <a class="scroll-hint" href="#about" aria-label="Défiler / Scroll"><span></span></a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="band wine">
+  <div class="wrap about">
+    <div class="reveal">
+      <h2><span data-l="fr">Créer des ponts entre les langues, les cultures et les institutions</span><span data-l="en">Building bridges between languages, cultures and institutions</span></h2>
+      <p>
+        <span data-l="fr">Formée aux lettres modernes puis à l'ingénierie de projets internationaux, j'allie rédaction, analyse et coopération. De l'Ambassade de la République de Moldova à Paris au journalisme en anglais, je transforme des sujets complexes en contenus clairs et utiles, en six langues.</span>
+        <span data-l="en">Trained in modern literature and then in international project design, I combine writing, analysis and cooperation. From the Embassy of the Republic of Moldova in Paris to journalism in English, I turn complex topics into clear, useful content, in six languages.</span>
+      </p>
+    </div>
+    <ul class="stats reveal">
+      <li><b data-count="6">6</b><span data-l="fr">langues parlées</span><span data-l="en">languages spoken</span></li>
+      <li><b data-count="4">4</b><span data-l="fr">expériences professionnelles</span><span data-l="en">professional roles</span></li>
+      <li><b data-count="4">4</b><span data-l="fr">projets universitaires</span><span data-l="en">university projects</span></li>
+      <li><b data-count="2">2</b><span data-l="fr">certifications internationales</span><span data-l="en">international certifications</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="band">
+  <div class="wrap">
+    <h2 class="reveal"><span data-l="fr">Expérience professionnelle</span><span data-l="en">Professional experience</span></h2>
+    <ol class="timeline">
+      <li class="reveal">
+        <p class="when"><span data-l="fr">Juin – Juillet 2026</span><span data-l="en">June – July 2026</span></p>
+        <h3><span data-l="fr">Stagiaire, Relations bilatérales et coopération politique</span><span data-l="en">Intern, Bilateral Relations and Political Cooperation</span></h3>
+        <p class="org"><span data-l="fr">Ambassade de la République de Moldova en République française · Paris</span><span data-l="en">Embassy of the Republic of Moldova to the French Republic · Paris</span></p>
+        <ul>
+          <li><span data-l="fr">Rédaction de notes d'analyse sur l'actualité internationale à destination de la direction diplomatique, synthétisant des développements politiques complexes en résumés clairs et exploitables.</span><span data-l="en">Wrote analytical notes on international affairs for the diplomatic leadership, distilling complex political developments into clear, actionable summaries.</span></li>
+          <li><span data-l="fr">Préparation de notes d'information sur les tendances économiques et les évolutions politiques en cours.</span><span data-l="en">Prepared briefing notes on economic trends and ongoing political developments.</span></li>
+          <li><span data-l="fr">Appui à la coordination d'événements institutionnels dans le cadre de la coopération économique bilatérale entre la Moldova et la France.</span><span data-l="en">Supported the coordination of institutional events within the bilateral economic cooperation between Moldova and France.</span></li>
+          <li><span data-l="fr">Recherches sur les secteurs stratégiques pertinents pour le développement économique et institutionnel de la République de Moldova.</span><span data-l="en">Researched strategic sectors relevant to the economic and institutional development of the Republic of Moldova.</span></li>
+          <li><span data-l="fr">Co-rédaction d'une feuille de route préliminaire de coopération bilatérale Moldova – France pour 2027-2028.</span><span data-l="en">Co-drafted a preliminary 2027–2028 bilateral cooperation roadmap between Moldova and France.</span></li>
+        </ul>
+      </li>
+      <li class="reveal">
+        <p class="when"><span data-l="fr">Mars 2025 – Avril 2026</span><span data-l="en">March 2025 – April 2026</span></p>
+        <h3><span data-l="fr">Rédactrice journalistique</span><span data-l="en">Journalist and Writer</span></h3>
+        <p class="org"><span data-l="fr">The Indiependent · À distance</span><span data-l="en">The Indiependent · Remote</span></p>
+        <ul>
+          <li><span data-l="fr">Rédaction et publication d'articles en anglais pour un lectorat international, en adaptant le ton, la structure et l'angle au public visé.</span><span data-l="en">Wrote and published English-language articles for an international readership, adapting tone, structure and angle to the audience.</span></li>
+          <li><span data-l="fr">Recherche, vérification et synthèse d'informations issues de multiples sources, dans le respect d'échéances récurrentes.</span><span data-l="en">Researched, fact-checked and synthesised information from multiple sources while meeting recurring deadlines.</span></li>
+        </ul>
+      </li>
+      <li class="reveal">
+        <p class="when"><span data-l="fr">Juin – Août 2024</span><span data-l="en">June – August 2024</span></p>
+        <h3><span data-l="fr">Traductrice</span><span data-l="en">Translator</span></h3>
+        <p class="org"><span data-l="fr">Cabinet d'avocats « Vitalie Caldîba » · République de Moldova</span><span data-l="en">“Vitalie Caldîba” law firm · Republic of Moldova</span></p>
+        <ul>
+          <li><span data-l="fr">Traduction de documents juridiques et administratifs du roumain et du russe vers le français et l'anglais, garantissant la précision terminologique et la fidélité du sens.</span><span data-l="en">Translated legal and administrative documents from Romanian and Russian into French and English, ensuring terminological accuracy and faithful meaning.</span></li>
+        </ul>
+      </li>
+      <li class="reveal">
+        <p class="when"><span data-l="fr">Juin – Août 2023</span><span data-l="en">June – August 2023</span></p>
+        <h3><span data-l="fr">Coordinatrice de communication</span><span data-l="en">Communications Coordinator</span></h3>
+        <p class="org"><span data-l="fr">Cave viticole « Zolotoi Aist » (vin et cognac) · République de Moldova</span><span data-l="en">“Zolotoi Aist” winery (wine and cognac) · Republic of Moldova</span></p>
+        <ul>
+          <li><span data-l="fr">Coordination de la communication et de la logistique pour des événements avec des partenaires internationaux, favorisant les échanges professionnels interculturels.</span><span data-l="en">Coordinated communication and logistics for events with international partners and stakeholders, fostering intercultural professional exchange.</span></li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="band deep">
+  <div class="wrap">
+    <h2 class="reveal"><span data-l="fr">Projets universitaires</span><span data-l="en">University projects</span></h2>
+    <div class="cards">
+      <article class="card reveal">
+        <span class="star">✦</span>
+        <p class="when"><span data-l="fr">Janvier – Juin 2026</span><span data-l="en">January – June 2026</span></p>
+        <h3><span data-l="fr">Chasse au trésor « L'Europe à Bordeaux »</span><span data-l="en">“Europe in Bordeaux” treasure hunt</span></h3>
+        <p><span data-l="fr">Création d'un concept narratif ludique pour faire découvrir au public les institutions européennes basées à Bordeaux.</span><span data-l="en">A playful, story-driven concept helping the public discover and understand the European institutions based in Bordeaux.</span></p>
+      </article>
+      <article class="card reveal">
+        <span class="star">✦</span>
+        <p class="when"><span data-l="fr">Janvier – Mai 2026</span><span data-l="en">January – May 2026</span></p>
+        <h3>Erasmus+ KA220-HED « AI4TeachEU »</h3>
+        <p><span data-l="fr">Élaboration d'une proposition de projet européen pour accompagner les enseignants dans l'innovation numérique et la pédagogie augmentée par l'IA.</span><span data-l="en">A European project proposal supporting teachers in digital innovation and AI-enhanced pedagogy.</span></p>
+      </article>
+      <article class="card reveal">
+        <span class="star">✦</span>
+        <p class="when"><span data-l="fr">Janvier – Mai 2026</span><span data-l="en">January – May 2026</span></p>
+        <h3><span data-l="fr">Newsletter pour la librairie « The Odyssey »</span><span data-l="en">Newsletter for “The Odyssey” bookshop</span></h3>
+        <p><span data-l="fr">Gestion des outils et du contenu pour développer l'identité de marque et une newsletter engageante d'une entreprise fictive.</span><span data-l="en">Managed the tools and content to build a brand identity and an engaging newsletter for a fictional business.</span></p>
+      </article>
+      <article class="card reveal">
+        <span class="star">✦</span>
+        <p class="when"><span data-l="fr">Février – Mai 2025</span><span data-l="en">February – May 2025</span></p>
+        <h3><span data-l="fr">Magazine « AMOR », première édition</span><span data-l="en">“AMOR” magazine, first issue</span></h3>
+        <p><span data-l="fr">Rédactrice en chef : rédaction et édition d'articles, identité éditoriale et mise en page du magazine.</span><span data-l="en">Editor-in-chief: wrote and edited articles and shaped the magazine's editorial identity and layout.</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section id="education" class="band">
+  <div class="wrap">
+    <h2 class="reveal"><span data-l="fr">Formation</span><span data-l="en">Education</span></h2>
+    <div class="edu">
+      <article class="reveal">
+        <p class="when">2025 – 2027</p>
+        <h3><span data-l="fr">Master Montage de Projets Transfrontaliers et Internationaux (LEA)</span><span data-l="en">Master's in Cross-Border and International Project Management (Applied Foreign Languages)</span></h3>
+        <p class="org">Université Bordeaux Montaigne · <span data-l="fr">Mention Bien</span><span data-l="en">Grade: Bien (with honours)</span></p>
+        <p class="tags">
+          <span data-l="fr">Droit international et européen · Gestion financière et budgétaire · Relations interculturelles · Management stratégique · Coopération et géopolitique · Ingénierie de projet · Mécanismes de coopération européenne · Projets transfrontaliers UE et hors UE · Mobilité internationale (Erasmus+)</span>
+          <span data-l="en">International and European law · Financial and budget management · Intercultural relations · Strategic management · Cooperation and geopolitics · Project engineering · European cooperation mechanisms · EU and non-EU cross-border projects · International mobility (Erasmus+)</span>
+        </p>
+      </article>
+      <article class="reveal">
+        <p class="when">2022 – 2025</p>
+        <h3><span data-l="fr">Licence de Lettres Modernes, Métiers de l'écriture et de l'intermédialité</span><span data-l="en">Bachelor's in Modern Literature, Writing Professions and Intermediality</span></h3>
+        <p class="org">Université Bordeaux Montaigne · <span data-l="fr">Mention Assez Bien</span><span data-l="en">Grade: Assez Bien</span></p>
+        <p class="tags">
+          <span data-l="fr">Recherche documentaire · Textes critiques et discours · Interculturalité et intermédialité</span>
+          <span data-l="en">Documentary research · Critical texts and discourse · Interculturality and intermediality</span>
+        </p>
+      </article>
+      <article class="reveal">
+        <p class="when">2020 – 2022</p>
+        <h3><span data-l="fr">Baccalauréat International (BI)</span><span data-l="en">International Baccalaureate (IB)</span></h3>
+        <p class="org">Le Gymnase Jean Sturm · Strasbourg</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="band wine">
+  <div class="wrap skills">
+    <div class="reveal">
+      <h2><span data-l="fr">Langues</span><span data-l="en">Languages</span></h2>
+      <ul class="bars">
+        <li style="--v:100%"><b><span data-l="fr">Roumain</span><span data-l="en">Romanian</span></b><i><span data-l="fr">Langue maternelle</span><span data-l="en">Native</span></i><s></s></li>
+        <li style="--v:100%"><b><span data-l="fr">Russe</span><span data-l="en">Russian</span></b><i><span data-l="fr">Langue maternelle</span><span data-l="en">Native</span></i><s></s></li>
+        <li style="--v:96%"><b><span data-l="fr">Français</span><span data-l="en">French</span></b><i>C2</i><s></s></li>
+        <li style="--v:96%"><b><span data-l="fr">Anglais</span><span data-l="en">English</span></b><i>C2</i><s></s></li>
+        <li style="--v:34%"><b><span data-l="fr">Espagnol</span><span data-l="en">Spanish</span></b><i>A2</i><s></s></li>
+        <li style="--v:18%"><b><span data-l="fr">Italien</span><span data-l="en">Italian</span></b><i>A1</i><s></s></li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <h2><span data-l="fr">Savoir-faire</span><span data-l="en">Know-how</span></h2>
+      <h3><span data-l="fr">Analyse et recherche</span><span data-l="en">Analysis and research</span></h3>
+      <p class="chips"><span data-l="fr"><i>Notes et briefings</i><i>Recherche indépendante</i><i>Vérification des faits</i><i>Rédaction multilingue</i></span><span data-l="en"><i>Notes and briefings</i><i>Independent research</i><i>Fact-checking</i><i>Multilingual writing</i></span></p>
+      <h3><span data-l="fr">Outils numériques et design</span><span data-l="en">Digital and design tools</span></h3>
+      <p class="chips"><i>Microsoft Office</i><i>Canva</i><i>Affinity Suite</i><i>DaVinci Resolve</i><i>WordPress</i><i>Figma</i><i>Mailchimp</i><i>Notion</i><i>CapCut</i></p>
+      <h3><span data-l="fr">Qualités relationnelles</span><span data-l="en">Interpersonal skills</span></h3>
+      <p class="chips"><span data-l="fr"><i>Communication interculturelle</i><i>Adaptabilité</i><i>Organisation sous délais serrés</i><i>Travail d'équipe multiculturel</i></span><span data-l="en"><i>Intercultural communication</i><i>Adaptability</i><i>Organised under tight deadlines</i><i>Multicultural teamwork</i></span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VOLUNTEERING + CERTIFICATIONS ============ -->
+<section class="band">
+  <div class="wrap duo">
+    <div class="reveal">
+      <h2><span data-l="fr">Bénévolat</span><span data-l="en">Volunteering</span></h2>
+      <p class="when"><span data-l="fr">Septembre 2026</span><span data-l="en">September 2026</span></p>
+      <h3>Fabrique de la Diplomatie 2026</h3>
+      <ul class="plain">
+        <li><span data-l="fr">Accueil d'un public diplomatique et varié.</span><span data-l="en">Welcomed diplomatic guests and a diverse public.</span></li>
+        <li><span data-l="fr">Connaissance du protocole diplomatique.</span><span data-l="en">Applied diplomatic protocol.</span></li>
+        <li><span data-l="fr">Formation au travail sous pression et en situation de forte tension.</span><span data-l="en">Trained to work under pressure and in high-tension situations.</span></li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <h2>Certifications</h2>
+      <div class="cert">
+        <b>UNDESA</b>
+        <p><span data-l="fr">Cadres internationaux pour l'intégrité et la lutte anti-corruption : normes de gouvernance et d'intégrité du secteur public.</span><span data-l="en">International frameworks for integrity and anti-corruption: public-sector governance and integrity standards.</span></p>
+      </div>
+      <div class="cert">
+        <b>INFF</b>
+        <p><span data-l="fr">Cadres nationaux de financement intégré, de la théorie à la pratique : stratégie de financement du développement.</span><span data-l="en">Integrated National Financing Frameworks, from theory to practice: development financing strategy.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="band contact">
+  <div class="wrap reveal">
+    <span class="big-star" aria-hidden="true">✦</span>
+    <h2><span data-l="fr">Travaillons ensemble</span><span data-l="en">Let's work together</span></h2>
+    <p><span data-l="fr">Disponible pour un stage de six mois à partir de janvier 2027, en coopération internationale, affaires européennes, diplomatie ou communication.</span><span data-l="en">Available for a six-month internship from January 2027 in international cooperation, European affairs, diplomacy or communication.</span></p>
+    <div class="cta center">
+      <a class="btn primary" href="mailto:ecaterina.vasiloi11@gmail.com">ecaterina.vasiloi11@gmail.com</a>
+      <a class="btn ghost" href="https://muckrack.com/ecaterina-vasiloi-" target="_blank" rel="noopener">Muck Rack ↗</a>
+    </div>
+    <p class="place">✦ Bordeaux, France</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>© 2026 Ecaterina Vasiloi · <span data-l="fr">Fait sous les étoiles à Bordeaux</span><span data-l="en">Made under the stars in Bordeaux</span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
