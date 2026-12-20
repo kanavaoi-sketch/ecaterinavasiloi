@@ -292,6 +292,7 @@ main {
   background: var(--paper); cursor: zoom-in; aspect-ratio: 16 / 10;
 }
 .shot.wide { grid-column: 1 / -1; aspect-ratio: auto; }
+.shot.wide img { object-fit: contain; max-height: 420px; background: #fff; }
 .shot img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
 .shot:hover img { transform: scale(1.04); }
 .articles { list-style: none; padding: 0; margin: 22px 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 12px; }
