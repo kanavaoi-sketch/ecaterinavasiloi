@@ -99,6 +99,7 @@
     lbImg.src = t.dataset.full;
     lbImg.alt = img ? img.alt : "";
     lbCap.textContent = img ? img.alt : "";
+    lbImg.classList.toggle("tall", t.hasAttribute("data-tall"));
     lb.showModal();
   }));
   document.getElementById("lb-close").addEventListener("click", () => lb.close());
