@@ -70,25 +70,78 @@
     const f = btn.dataset.filter;
     filterBtns.forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
     document.querySelectorAll(".work").forEach(w => {
-      w.hidden = f !== "all" && w.dataset.cat !== f;
+      w.hidden = f !== "all" && !w.dataset.cat.split(" ").includes(f);
       if (!w.hidden) w.classList.add("in");
     });
   }));
 
-  /* ---------- Work samples: picture viewer ---------- */
+  /* ---------- Work samples: project details ---------- */
+  const open = id => {
+    const d = document.getElementById(id);
+    if (!d || !d.showModal) return;
+    d.showModal();
+    if (id === "case-magazine") initBook();
+  };
+  document.querySelectorAll("[data-open]").forEach(b =>
+    b.addEventListener("click", () => open(b.dataset.open)));
+  document.querySelectorAll("dialog").forEach(d => {
+    d.querySelector("[data-close]")?.addEventListener("click", () => d.close());
+    // click on the dark backdrop closes the dialog
+    d.addEventListener("click", e => { if (e.target === d) d.close(); });
+  });
+
+  /* ---------- Picture viewer ---------- */
   const lb = document.getElementById("lightbox");
   const lbImg = document.getElementById("lb-img");
   const lbCap = document.getElementById("lb-cap");
-  document.querySelectorAll(".thumb[data-full]").forEach(t => t.addEventListener("click", () => {
+  document.querySelectorAll(".shot[data-full]").forEach(t => t.addEventListener("click", () => {
     const img = t.querySelector("img");
     lbImg.src = t.dataset.full;
     lbImg.alt = img ? img.alt : "";
-    const title = t.closest(".work")?.querySelector("h3");
-    lbCap.textContent = title ? title.innerText : "";
-    if (lb.showModal) lb.showModal();
+    lbCap.textContent = img ? img.alt : "";
+    lb.showModal();
   }));
   document.getElementById("lb-close").addEventListener("click", () => lb.close());
-  lb.addEventListener("click", e => { if (e.target === lb) lb.close(); });
+
+  /* ---------- Magazine flip book (StPageFlip) ---------- */
+  const PAGES = 30;
+  let book = null;
+  function initBook() {
+    if (book) return;
+    const el = document.getElementById("book");
+    const count = document.getElementById("book-count");
+    for (let i = 1; i <= PAGES; i++) {
+      const n = String(i).padStart(2, "0");
+      const page = document.createElement("div");
+      page.className = "page";
+      if (i === 1 || i === PAGES) page.dataset.density = "hard";
+      const img = document.createElement("img");
+      img.src = "assets/work/magazine/p-" + n + ".jpg";
+      img.alt = "Page " + i;
+      page.appendChild(img);
+      el.appendChild(page);
+    }
+    const show = i => { count.textContent = (i + 1) + " / " + PAGES; };
+    if (!window.St || !St.PageFlip) {
+      // library missing: pages simply scroll
+      el.classList.add("plain-pages");
+      return;
+    }
+    book = new St.PageFlip(el, {
+      width: 414, height: 585, size: "stretch",
+      minWidth: 220, maxWidth: 500, minHeight: 311, maxHeight: 707,
+      showCover: true, usePortrait: true, mobileScrollSupport: false,
+      maxShadowOpacity: 0.4, flippingTime: calm ? 1 : 800
+    });
+    book.loadFromHTML(el.querySelectorAll(".page"));
+    book.on("flip", e => show(e.data));
+    document.getElementById("book-prev").addEventListener("click", () => book.flipPrev());
+    document.getElementById("book-next").addEventListener("click", () => book.flipNext());
+    document.getElementById("case-magazine").addEventListener("keydown", e => {
+      if (e.key === "ArrowRight") book.flipNext();
+      if (e.key === "ArrowLeft") book.flipPrev();
+    });
+  }
 
   /* ---------- Starry sky ---------- */
   const sky = document.getElementById("sky");

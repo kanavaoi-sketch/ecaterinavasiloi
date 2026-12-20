@@ -80,7 +80,7 @@
     <ul class="stats reveal">
       <li><b data-count="6">6</b><span data-l="fr">langues parlées</span><span data-l="en">languages spoken</span></li>
       <li><b data-count="4">4</b><span data-l="fr">expériences professionnelles</span><span data-l="en">professional roles</span></li>
-      <li><b data-count="4">4</b><span data-l="fr">projets universitaires</span><span data-l="en">university projects</span></li>
+      <li><b data-count="5">5</b><span data-l="fr">projets universitaires</span><span data-l="en">university projects</span></li>
       <li><b data-count="2">2</b><span data-l="fr">certifications internationales</span><span data-l="en">international certifications</span></li>
     </ul>
   </div>
@@ -139,6 +139,12 @@
     <div class="cards">
       <article class="card reveal">
         <span class="star">✦</span>
+        <p class="when"><span data-l="fr">Janvier – Avril 2026</span><span data-l="en">January – April 2026</span></p>
+        <h3><span data-l="fr">Refonte de l'arborescence d'un site web</span><span data-l="en">Website structure redesign</span></h3>
+        <p><span data-l="fr">Audit, nouvelle arborescence et wireframes Figma pour le site de l'Ambassade de Moldavie en France.</span><span data-l="en">Audit, new site structure and Figma wireframes for the website of the Embassy of Moldova in France.</span></p>
+      </article>
+      <article class="card reveal">
+        <span class="star">✦</span>
         <p class="when"><span data-l="fr">Janvier – Juin 2026</span><span data-l="en">January – June 2026</span></p>
         <h3><span data-l="fr">Chasse au trésor « L'Europe à Bordeaux »</span><span data-l="en">“Europe in Bordeaux” treasure hunt</span></h3>
         <p><span data-l="fr">Création d'un concept narratif ludique pour faire découvrir au public les institutions européennes basées à Bordeaux.</span><span data-l="en">A playful, story-driven concept helping the public discover and understand the European institutions based in Bordeaux.</span></p>
@@ -158,7 +164,7 @@
       <article class="card reveal">
         <span class="star">✦</span>
         <p class="when"><span data-l="fr">Février – Mai 2025</span><span data-l="en">February – May 2025</span></p>
-        <h3><span data-l="fr">Magazine « AMOR », première édition</span><span data-l="en">“AMOR” magazine, first issue</span></h3>
+        <h3><span data-l="fr">Magazine « Rouge, à la vie, à l'amor », n° 1</span><span data-l="en">“Rouge, à la vie, à l'amor” magazine, issue 1</span></h3>
         <p><span data-l="fr">Rédactrice en chef : rédaction et édition d'articles, identité éditoriale et mise en page du magazine.</span><span data-l="en">Editor-in-chief: wrote and edited articles and shaped the magazine's editorial identity and layout.</span></p>
       </article>
     </div>
@@ -168,72 +174,74 @@
 <!-- ============ WORK SAMPLES ============ -->
 <!--
   HOW TO ADD A SAMPLE
-  1. Put the picture in assets/work/ (for example assets/work/amor-cover.jpg).
-  2. Copy one <article class="work"> block and set data-cat to: press, editorial, comms or eu.
-  3. Replace the <div class="thumb cover">…</div> with:
-       <button class="thumb" type="button" data-full="assets/work/amor-cover.jpg">
-         <img src="assets/work/amor-cover.jpg" alt="Couverture du magazine AMOR" loading="lazy">
-       </button>
-     Clicking the picture opens it full size.
-  4. For an article or a PDF, use a link:  <a class="go" href="assets/work/file.pdf" target="_blank" rel="noopener">…</a>
+  - Pictures go in assets/work/<project>/.
+  - Each card opens a <dialog class="case"> further down the page (button data-open="case-id").
+  - Any <button class="shot" data-full="..."> opens its picture full size.
 -->
 <section id="work" class="band">
   <div class="wrap">
     <h2 class="reveal"><span data-l="fr">Exemples de réalisations</span><span data-l="en">Work samples</span></h2>
-    <p class="lead reveal"><span data-l="fr">Un aperçu concret de ce que j'ai écrit, conçu et coordonné.</span><span data-l="en">A concrete look at what I have written, designed and coordinated.</span></p>
+    <p class="lead reveal"><span data-l="fr">Un aperçu concret de ce que j'ai écrit, conçu et coordonné. Cliquez sur un projet pour en voir le détail.</span><span data-l="en">A concrete look at what I have written, designed and coordinated. Click a project to see the details.</span></p>
     <div class="filters reveal" role="group" aria-label="Filtrer / Filter">
       <button type="button" id="f-all" data-filter="all" aria-pressed="true"><span data-l="fr">Tout</span><span data-l="en">All</span></button>
+      <button type="button" id="f-eu" data-filter="eu"  aria-pressed="false"><span data-l="fr">Projets internationaux</span><span data-l="en">International projects</span></button>
+      <button type="button" id="f-digital" data-filter="digital" aria-pressed="false"><span data-l="fr">Digital et UX</span><span data-l="en">Digital and UX</span></button>
       <button type="button" id="f-press" data-filter="press" aria-pressed="false"><span data-l="fr">Journalisme</span><span data-l="en">Journalism</span></button>
       <button type="button" id="f-editorial" data-filter="editorial" aria-pressed="false"><span data-l="fr">Édition</span><span data-l="en">Publishing</span></button>
       <button type="button" id="f-comms" data-filter="comms" aria-pressed="false">Communication</button>
-      <button type="button" id="f-eu" data-filter="eu" aria-pressed="false"><span data-l="fr">Projets européens</span><span data-l="en">European projects</span></button>
     </div>
     <div class="works">
-      <article class="work reveal" data-cat="press">
-        <div class="thumb cover">The Indiependent</div>
+
+      <article class="work reveal" data-cat="digital">
+        <button class="thumb" type="button" data-open="case-embassy"><img src="assets/work/embassy/slide-01.jpg" alt="" loading="lazy"></button>
         <div class="work-body">
-          <p class="kind"><span data-l="fr">Journalisme</span><span data-l="en">Journalism</span></p>
-          <h3><span data-l="fr">Articles publiés en anglais</span><span data-l="en">Published articles in English</span></h3>
-          <p><span data-l="fr">Articles rédigés pour un lectorat international entre 2025 et 2026.</span><span data-l="en">Articles written for an international readership in 2025 and 2026.</span></p>
-          <a class="go" href="https://muckrack.com/ecaterina-vasiloi-" target="_blank" rel="noopener"><span data-l="fr">Lire les articles</span><span data-l="en">Read the articles</span> ↗</a>
+          <p class="kind"><span data-l="fr">Digital et UX · Janv. – Avr. 2026</span><span data-l="en">Digital and UX · Jan – Apr 2026</span></p>
+          <h3><span data-l="fr">Refonte de l'arborescence d'un site institutionnel</span><span data-l="en">Information architecture redesign of an institutional website</span></h3>
+          <p><span data-l="fr">Audit complet et proposition de refonte du site de l'Ambassade de Moldavie en France : arborescence, wireframes Figma, réseaux sociaux.</span><span data-l="en">Full audit and redesign proposal for the website of the Embassy of Moldova in France: site structure, Figma wireframes, social media.</span></p>
+          <button class="go" type="button" data-open="case-embassy"><span data-l="fr">Voir le projet</span><span data-l="en">View project</span> →</button>
         </div>
       </article>
+
+      <article class="work reveal" data-cat="eu comms">
+        <button class="thumb" type="button" data-open="case-geo"><img src="assets/work/geocaching/conception-cover.jpg" alt="" loading="lazy" style="object-position:top"></button>
+        <div class="work-body">
+          <p class="kind"><span data-l="fr">Projets internationaux · Janv. – Juin 2026</span><span data-l="en">International projects · Jan – Jun 2026</span></p>
+          <h3><span data-l="fr">Géocaching « L'Europe à Bordeaux »</span><span data-l="en">“Europe in Bordeaux” geocaching</span></h3>
+          <p><span data-l="fr">Conception d'un parcours européen en 8 étapes, puis réalisation d'un jeu partenaire : QR codes, Gantt, lancement sur Instagram et TikTok.</span><span data-l="en">Designed an 8-stage European trail, then delivered a partner team's game: QR codes, Gantt chart, launch on Instagram and TikTok.</span></p>
+          <button class="go" type="button" data-open="case-geo"><span data-l="fr">Voir le projet</span><span data-l="en">View project</span> →</button>
+        </div>
+      </article>
+
       <article class="work reveal" data-cat="editorial">
-        <div class="thumb cover">AMOR</div>
+        <button class="thumb" type="button" data-open="case-magazine"><img src="assets/work/magazine/p-01.jpg" alt="" loading="lazy" style="object-position:top"></button>
         <div class="work-body">
-          <p class="kind"><span data-l="fr">Édition</span><span data-l="en">Publishing</span></p>
-          <h3><span data-l="fr">Magazine « AMOR », n° 1</span><span data-l="en">“AMOR” magazine, issue 1</span></h3>
-          <p><span data-l="fr">Rédactrice en chef : ligne éditoriale, articles et mise en page.</span><span data-l="en">Editor-in-chief: editorial line, articles and layout.</span></p>
-          <p class="soon"><span data-l="fr">✦ Pages à venir</span><span data-l="en">✦ Pages coming soon</span></p>
+          <p class="kind"><span data-l="fr">Édition · Févr. – Mai 2025</span><span data-l="en">Publishing · Feb – May 2025</span></p>
+          <h3><span data-l="fr">Magazine « Rouge, à la vie, à l'amor », n° 1</span><span data-l="en">“Rouge, à la vie, à l'amor” magazine, issue 1</span></h3>
+          <p><span data-l="fr">Rédactrice en chef d'un magazine culturel de 30 pages. Feuilletez-le comme un vrai livre.</span><span data-l="en">Editor-in-chief of a 30-page culture magazine. Leaf through it like a real book.</span></p>
+          <button class="go" type="button" data-open="case-magazine"><span data-l="fr">Feuilleter le magazine</span><span data-l="en">Read the magazine</span> →</button>
         </div>
       </article>
+
+      <article class="work reveal" data-cat="press">
+        <button class="thumb" type="button" data-open="case-articles"><img src="assets/work/articles/moldova-cover.jpg" alt="" loading="lazy"></button>
+        <div class="work-body">
+          <p class="kind"><span data-l="fr">Journalisme · 2025</span><span data-l="en">Journalism · 2025</span></p>
+          <h3><span data-l="fr">Articles pour The Indiependent</span><span data-l="en">Articles for The Indiependent</span></h3>
+          <p><span data-l="fr">Huit articles en anglais : voyage, critiques de livres et de films, actualité du jeu vidéo.</span><span data-l="en">Eight articles in English: travel, book and film reviews, video game news.</span></p>
+          <button class="go" type="button" data-open="case-articles"><span data-l="fr">Lire les articles</span><span data-l="en">Read the articles</span> →</button>
+        </div>
+      </article>
+
       <article class="work reveal" data-cat="comms">
         <div class="thumb cover">The Odyssey</div>
         <div class="work-body">
-          <p class="kind">Communication</p>
+          <p class="kind"><span data-l="fr">Communication · Janv. – Mai 2026</span><span data-l="en">Communication · Jan – May 2026</span></p>
           <h3><span data-l="fr">Newsletter de librairie</span><span data-l="en">Bookshop newsletter</span></h3>
           <p><span data-l="fr">Identité de marque et newsletter pour une librairie fictive.</span><span data-l="en">Brand identity and newsletter for a fictional bookshop.</span></p>
           <p class="soon"><span data-l="fr">✦ Aperçu à venir</span><span data-l="en">✦ Preview coming soon</span></p>
         </div>
       </article>
-      <article class="work reveal" data-cat="eu">
-        <div class="thumb cover">AI4TeachEU</div>
-        <div class="work-body">
-          <p class="kind"><span data-l="fr">Projets européens</span><span data-l="en">European projects</span></p>
-          <h3><span data-l="fr">Proposition Erasmus+ KA220-HED</span><span data-l="en">Erasmus+ KA220-HED proposal</span></h3>
-          <p><span data-l="fr">Projet européen sur l'innovation numérique et la pédagogie augmentée par l'IA.</span><span data-l="en">European project on digital innovation and AI-enhanced teaching.</span></p>
-          <p class="soon"><span data-l="fr">✦ Extraits à venir</span><span data-l="en">✦ Excerpts coming soon</span></p>
-        </div>
-      </article>
-      <article class="work reveal" data-cat="eu">
-        <div class="thumb cover">L'Europe à Bordeaux</div>
-        <div class="work-body">
-          <p class="kind"><span data-l="fr">Projets européens</span><span data-l="en">European projects</span></p>
-          <h3><span data-l="fr">Chasse au trésor européenne</span><span data-l="en">European treasure hunt</span></h3>
-          <p><span data-l="fr">Parcours ludique à la découverte des institutions européennes de Bordeaux.</span><span data-l="en">A playful trail discovering the European institutions in Bordeaux.</span></p>
-          <p class="soon"><span data-l="fr">✦ Visuels à venir</span><span data-l="en">✦ Visuals coming soon</span></p>
-        </div>
-      </article>
+
     </div>
   </div>
 </section>
@@ -343,12 +351,110 @@
   <p>© 2026 Ecaterina Vasiloi</p>
 </footer>
 
+<!-- ============ PROJECT DETAILS (opened from the work cards) ============ -->
+
+<dialog class="case" id="case-embassy" aria-labelledby="t-embassy">
+  <button class="close" type="button" data-close aria-label="Fermer / Close">×</button>
+  <p class="kind"><span data-l="fr">Digital et UX · Janvier – Avril 2026</span><span data-l="en">Digital and UX · January – April 2026</span></p>
+  <h2 id="t-embassy"><span data-l="fr">Refonte de l'arborescence d'un site institutionnel</span><span data-l="en">Information architecture redesign of an institutional website</span></h2>
+  <p class="meta"><span data-l="fr">Site de l'Ambassade de la République de Moldova en France · En binôme avec Stecy Rousseau · Master 1 MPTI</span><span data-l="en">Website of the Embassy of the Republic of Moldova in France · With Stecy Rousseau · Master's year 1</span></p>
+  <div class="case-grid">
+    <div>
+      <h3><span data-l="fr">Ce que j'ai fait</span><span data-l="en">What I did</span></h3>
+      <ul class="plain">
+        <li><span data-l="fr">Analyse stratégique et communicationnelle : publics cibles, énonciation, scénographie et analyse sémiotique du site.</span><span data-l="en">Strategic and communication analysis: target audiences, voice, layout and semiotic analysis of the site.</span></li>
+        <li><span data-l="fr">Audit d'accessibilité et de performance avec Contrast Checker, EcoIndex, une grille d'audit ergonomique et la checklist Opquast.</span><span data-l="en">Accessibility and performance audit using Contrast Checker, EcoIndex, an ergonomic audit grid and the Opquast checklist.</span></li>
+        <li><span data-l="fr">Nouvelle arborescence en deux versions et wireframes réalisés sur Figma, avec une navigation bilingue FR/EN.</span><span data-l="en">New site structure in two iterations and wireframes built in Figma, with bilingual FR/EN navigation.</span></li>
+        <li><span data-l="fr">Stratégie de community management : audit de Facebook, Instagram et X, ligne éditoriale et axes de storytelling.</span><span data-l="en">Community management strategy: audit of Facebook, Instagram and X, editorial line and storytelling angles.</span></li>
+      </ul>
+      <ul class="figs">
+        <li><b>4</b><span data-l="fr">outils d'audit</span><span data-l="en">audit tools</span></li>
+        <li><b>2</b><span data-l="fr">versions d'arborescence</span><span data-l="en">structure iterations</span></li>
+        <li><b>3</b><span data-l="fr">réseaux sociaux analysés</span><span data-l="en">social networks reviewed</span></li>
+      </ul>
+      <p class="chips"><i>Figma</i><i>Canva</i><i>Google Sheets</i><i>Opquast</i><i>EcoIndex</i></p>
+    </div>
+    <div class="gallery">
+      <button class="shot" type="button" data-full="assets/work/embassy/slide-01.jpg"><img src="assets/work/embassy/slide-01.jpg" alt="Présentation : Ambassade de Moldavie, refonte digitale" loading="lazy"></button>
+      <button class="shot" type="button" data-full="assets/work/embassy/slide-09.jpg"><img src="assets/work/embassy/slide-09.jpg" alt="Les publics cibles du site" loading="lazy"></button>
+      <button class="shot" type="button" data-full="assets/work/embassy/slide-11.jpg"><img src="assets/work/embassy/slide-11.jpg" alt="Audit d'accessibilité : Contrast Checker" loading="lazy"></button>
+      <button class="shot" type="button" data-full="assets/work/embassy/slide-16.jpg"><img src="assets/work/embassy/slide-16.jpg" alt="Arborescence proposée" loading="lazy"></button>
+      <button class="shot" type="button" data-full="assets/work/embassy/slide-17.jpg"><img src="assets/work/embassy/slide-17.jpg" alt="Wireframe réalisé sur Figma" loading="lazy"></button>
+      <button class="shot" type="button" data-full="assets/work/embassy/slide-22.jpg"><img src="assets/work/embassy/slide-22.jpg" alt="Améliorations de la ligne éditoriale et du storytelling" loading="lazy"></button>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="case" id="case-geo" aria-labelledby="t-geo">
+  <button class="close" type="button" data-close aria-label="Fermer / Close">×</button>
+  <p class="kind"><span data-l="fr">Projets internationaux · Janvier – Juin 2026</span><span data-l="en">International projects · January – June 2026</span></p>
+  <h2 id="t-geo"><span data-l="fr">Géocaching « L'Europe à Bordeaux »</span><span data-l="en">“Europe in Bordeaux” geocaching</span></h2>
+  <p class="meta"><span data-l="fr">Équipe de 4 étudiantes internationales · Cours de pilotage de projet, Master 1 MPTI</span><span data-l="en">Team of 4 international students · Project management course, Master's year 1</span></p>
+  <div class="case-grid">
+    <div>
+      <h3><span data-l="fr">1. Conception</span><span data-l="en">1. Design</span></h3>
+      <p><span data-l="fr">Un parcours urbain de 8 étapes (3,4 km, environ 46 min) pour faire découvrir les lieux européens et internationaux de Bordeaux : de la place de l'Ukraine au consulat d'Allemagne, en passant par la Maison de l'Europe, l'Institut Cervantes et les consulats. Énigmes, règlement du jeu et planning de mise en place.</span><span data-l="en">An 8-stage city trail (3.4 km, about 46 minutes) through Bordeaux's European and international landmarks: from Place de l'Ukraine to the German consulate, via the Maison de l'Europe, the Instituto Cervantes and the consulates. Riddles, game rules and a roll-out plan.</span></p>
+      <h3><span data-l="fr">2. Réalisation</span><span data-l="en">2. Delivery</span></h3>
+      <ul class="plain">
+        <li><span data-l="fr">Mise en œuvre du parcours d'une équipe partenaire, « Les Femmes internationales de Bordeaux », du 1er au 22 avril 2026.</span><span data-l="en">Delivered a partner team's trail, “The International Women of Bordeaux”, from 1 to 22 April 2026.</span></li>
+        <li><span data-l="fr">Co-responsable du pôle technique : création des sites et génération des QR codes, pose des caches et tests sur le terrain.</span><span data-l="en">Co-led the technical side: built the web pages, generated the QR codes, placed the caches and ran field tests.</span></li>
+        <li><span data-l="fr">Planification sur Notion avec un diagramme de Gantt et un tableau Kanban.</span><span data-l="en">Planned the work in Notion with a Gantt chart and a Kanban board.</span></li>
+        <li><span data-l="fr">Lancement sur Instagram et TikTok avec une stratégie de crossposting.</span><span data-l="en">Launched on Instagram and TikTok with a cross-posting strategy.</span></li>
+      </ul>
+      <ul class="figs">
+        <li><b>18 879</b><span data-l="fr">vues sur les réseaux</span><span data-l="en">social media views</span></li>
+        <li><b>494</b><span data-l="fr">mentions J'aime</span><span data-l="en">likes</span></li>
+        <li><b>98</b><span data-l="fr">partages</span><span data-l="en">shares</span></li>
+      </ul>
+      <p class="chips"><i>Notion</i><i>Google Sites</i><i>QR codes</i><i>Instagram</i><i>TikTok</i></p>
+    </div>
+    <div class="gallery">
+      <button class="shot wide" type="button" data-full="assets/work/geocaching/route-map.jpg"><img src="assets/work/geocaching/route-map.jpg" alt="Le tracé du parcours dans Bordeaux" loading="lazy"></button>
+      <button class="shot" type="button" data-full="assets/work/geocaching/conception-cover.jpg"><img src="assets/work/geocaching/conception-cover.jpg" alt="Dossier de conception « L'Europe à Bordeaux »" loading="lazy" style="object-position:top"></button>
+      <button class="shot" type="button" data-full="assets/work/geocaching/realisation-cover.jpg"><img src="assets/work/geocaching/realisation-cover.jpg" alt="Dossier de réalisation « Les Femmes internationales de Bordeaux »" loading="lazy" style="object-position:top"></button>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="case book-case" id="case-magazine" aria-labelledby="t-mag">
+  <button class="close" type="button" data-close aria-label="Fermer / Close">×</button>
+  <p class="kind"><span data-l="fr">Édition · Février – Mai 2025 · Université Bordeaux Montaigne</span><span data-l="en">Publishing · February – May 2025 · Université Bordeaux Montaigne</span></p>
+  <h2 id="t-mag"><span data-l="fr">« Rouge, à la vie, à l'amor », n° 1</span><span data-l="en">“Rouge, à la vie, à l'amor”, issue 1</span></h2>
+  <p class="meta"><span data-l="fr">Rédactrice en chef : ligne éditoriale, éditorial, rédaction et édition d'articles, mise en page. Avec Naia Itoiz, Carla Vicentini et Léa Gonzalez.</span><span data-l="en">Editor-in-chief: editorial line, editor's letter, writing and editing articles, layout. With Naia Itoiz, Carla Vicentini and Léa Gonzalez.</span></p>
+  <div class="book-stage"><div id="book"></div></div>
+  <div class="book-bar">
+    <button type="button" id="book-prev" aria-label="Page précédente / Previous page">←</button>
+    <span id="book-count" aria-live="polite">1 / 30</span>
+    <button type="button" id="book-next" aria-label="Page suivante / Next page">→</button>
+  </div>
+  <p class="hint"><span data-l="fr">Cliquez sur un coin, faites glisser une page ou utilisez les flèches du clavier.</span><span data-l="en">Click a corner, drag a page or use the arrow keys.</span></p>
+</dialog>
+
+<dialog class="case" id="case-articles" aria-labelledby="t-art">
+  <button class="close" type="button" data-close aria-label="Fermer / Close">×</button>
+  <p class="kind"><span data-l="fr">Journalisme · Mars 2025 – Avril 2026</span><span data-l="en">Journalism · March 2025 – April 2026</span></p>
+  <h2 id="t-art"><span data-l="fr">Articles pour The Indiependent</span><span data-l="en">Articles for The Indiependent</span></h2>
+  <p class="meta"><span data-l="fr">Rédactrice pour un média britannique en ligne, en anglais. Sujets choisis, recherchés et vérifiés en autonomie, publiés à un rythme régulier.</span><span data-l="en">Writer for a UK online publication, in English. Topics pitched, researched and fact-checked independently, published on a regular schedule.</span></p>
+  <ol class="articles">
+    <li><p class="when">27/10/2025 · <span data-l="fr">Livres</span><span data-l="en">Books</span></p><h3>Book Review: Mary Ventura and the Ninth Kingdom // Sylvia Plath</h3><p class="links"><a href="assets/work/articles/mary-ventura-review.pdf" target="_blank" rel="noopener">PDF ↗</a></p></li>
+    <li><p class="when">07/07/2025 · <span data-l="fr">Jeu vidéo</span><span data-l="en">Gaming</span></p><h3>Resident Evil: Survival Unit, a new game from Aniplex and JOYCITY</h3><p class="links"><a href="assets/work/articles/resident-evil-survival-unit.pdf" target="_blank" rel="noopener">PDF ↗</a></p></li>
+    <li><p class="when">25/06/2025 · <span data-l="fr">Cinéma</span><span data-l="en">Film</span></p><h3>‘Ballerina’ Review: A Visually Stunning Misfire</h3><p class="links"><a href="assets/work/articles/ballerina-review.pdf" target="_blank" rel="noopener">PDF ↗</a></p></li>
+    <li><p class="when">23/06/2025 · <span data-l="fr">Jeu vidéo, analyse</span><span data-l="en">Gaming, feature</span></p><h3>PS2 Remakes: Cashing in on Nostalgia</h3><p class="links"><a href="https://www.indiependent.co.uk/ps2-remakes-cashing-in-on-nostalgia/" target="_blank" rel="noopener"><span data-l="fr">Lire en ligne</span><span data-l="en">Read online</span> ↗</a><a href="assets/work/articles/ps2-remakes.pdf" target="_blank" rel="noopener">PDF ↗</a></p></li>
+    <li><p class="when">23/05/2025 · <span data-l="fr">Voyage</span><span data-l="en">Travel</span></p><h3>Travelling to: The Republic of Moldova</h3><p class="links"><a href="https://www.indiependent.co.uk/travelling-to-the-republic-of-moldova/" target="_blank" rel="noopener"><span data-l="fr">Lire en ligne</span><span data-l="en">Read online</span> ↗</a><a href="assets/work/articles/travelling-to-moldova.pdf" target="_blank" rel="noopener">PDF ↗</a></p></li>
+    <li><p class="when">28/04/2025 · <span data-l="fr">Livres</span><span data-l="en">Books</span></p><h3>Before the Coffee Gets Cold: Finding Closure at the Bottom of a Cup</h3><p class="links"><a href="assets/work/articles/before-the-coffee-gets-cold.pdf" target="_blank" rel="noopener">PDF ↗</a></p></li>
+    <li><p class="when">28/04/2025 · <span data-l="fr">Jeu vidéo</span><span data-l="en">Gaming</span></p><h3>Resident Evil 4 Remake: A record-breaking success for the franchise</h3><p class="links"><a href="assets/work/articles/resident-evil-4-remake.pdf" target="_blank" rel="noopener">PDF ↗</a></p></li>
+    <li><p class="when">07/04/2025 · <span data-l="fr">Jeu vidéo</span><span data-l="en">Gaming</span></p><h3>InZOI has sold one million copies after just one week in Early Access on Steam</h3><p class="links"><a href="assets/work/articles/inzoi-one-million.pdf" target="_blank" rel="noopener">PDF ↗</a></p></li>
+  </ol>
+  <p class="cta"><a class="btn ghost" href="https://muckrack.com/ecaterina-vasiloi-" target="_blank" rel="noopener"><span data-l="fr">Tous mes articles sur Muck Rack</span><span data-l="en">All my articles on Muck Rack</span> ↗</a></p>
+</dialog>
+
 <dialog class="lightbox" id="lightbox">
   <button class="close" type="button" id="lb-close" aria-label="Fermer / Close">×</button>
   <img id="lb-img" alt="">
   <p id="lb-cap"></p>
 </dialog>
 
+<script src="vendor/page-flip.browser.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
