@@ -31,7 +31,11 @@
 
   /* ---------- Sticky nav background + active link ---------- */
   const nav = document.querySelector(".nav");
-  const onScroll = () => nav.classList.toggle("solid", scrollY > 30);
+  const toTop = document.getElementById("to-top");
+  const onScroll = () => {
+    nav.classList.toggle("solid", scrollY > 30);
+    toTop.classList.toggle("show", scrollY > innerHeight * 0.8);
+  };
   addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 

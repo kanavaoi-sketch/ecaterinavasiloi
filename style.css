@@ -384,6 +384,18 @@ main {
 .foot { text-align: center; padding: 28px 16px 36px; color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--line); }
 .foot p { margin: 0; }
 
+/* Back-to-top button */
+.to-top {
+  position: fixed; right: clamp(16px, 3vw, 32px); bottom: clamp(16px, 3vw, 32px); z-index: 9;
+  width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--bordeaux); color: var(--cream); text-decoration: none; font-size: 22px; font-weight: 700;
+  box-shadow: 0 12px 28px -10px rgba(94, 15, 36, .7);
+  opacity: 0; transform: translateY(16px); pointer-events: none;
+  transition: opacity .3s, transform .3s, background .2s;
+}
+.to-top.show { opacity: 1; transform: none; pointer-events: auto; }
+.to-top:hover { background: var(--wine); transform: translateY(-3px); }
+
 /* ===== Scroll reveal ===== */
 .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s ease, transform .9s ease; }
 .reveal.in { opacity: 1; transform: none; }
