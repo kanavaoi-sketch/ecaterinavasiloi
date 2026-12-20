@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers config: serves this folder as a static site.
+  "name": "ecaterinavasiloi",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./"
+  },
+  // Lets `wrangler preview` build previews for pull requests.
+  "previews": {}
+}
